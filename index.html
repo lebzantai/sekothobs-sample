@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Sekothobs · Building contractors, Polokwane</title>
-  <meta name="description" content="Sekothobs is a black women-owned building contractor in Polokwane, Limpopo. New builds, alterations, and project management from Palm Centre." />
+  <meta name="description" content="Sekothobs is a wholly black female-owned construction, project management and civil contractor. Established 2015. CIDB graded. Current and completed projects with SANBI, SANAS, UNISA and Sefako Makgatho." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,460;8..60,560&display=swap" rel="stylesheet" />
@@ -35,28 +35,6 @@
     }
     img { max-width: 100%; display: block; }
     a { color: inherit; }
-    .sample-bar {
-      background: var(--blue-deep);
-      color: #e7eef3;
-      font-size: 13px;
-      letter-spacing: 0.02em;
-      padding: 10px 20px;
-      display: flex;
-      gap: 12px;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .sample-bar strong { color: #f0c27a; font-weight: 600; }
-    .sample-bar button {
-      background: transparent;
-      border: 1px solid rgba(255,255,255,0.25);
-      color: #fff;
-      border-radius: 999px;
-      padding: 4px 10px;
-      font: inherit;
-      font-size: 12px;
-      cursor: pointer;
-    }
     header {
       position: sticky;
       top: 0;
@@ -117,11 +95,6 @@
       color: #fff;
       border: 1px solid rgba(255,255,255,0.4);
     }
-    .btn-line {
-      background: transparent;
-      color: var(--ink);
-      border: 1px solid var(--ink);
-    }
     .hero {
       position: relative;
       min-height: 88vh;
@@ -168,10 +141,10 @@
       line-height: 0.95;
       letter-spacing: -0.03em;
       margin: 0 0 18px;
-      max-width: 12ch;
+      max-width: 14ch;
     }
     .lede {
-      max-width: 38rem;
+      max-width: 42rem;
       font-size: 18px;
       color: rgba(255,255,255,0.86);
       margin: 0 0 28px;
@@ -184,7 +157,7 @@
       position: relative;
       z-index: 2;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 1px;
       background: var(--line);
       border: 1px solid var(--line);
@@ -209,7 +182,7 @@
       display: grid;
       grid-template-columns: 1.05fr 0.95fr;
       gap: 56px;
-      align-items: center;
+      align-items: start;
     }
     .kicker {
       letter-spacing: 0.22em;
@@ -246,64 +219,50 @@
       text-transform: uppercase;
       padding: 8px 12px;
     }
-    .sepedi {
-      margin-top: 22px;
-      padding-top: 18px;
-      border-top: 1px solid var(--line);
-      font-family: "Source Serif 4", Georgia, serif;
-      font-size: 22px;
-      color: var(--blue-deep);
-    }
-    .services { background: var(--white); }
+    .services { background: var(--paper-2); }
     .service-grid {
       display: grid;
-      grid-template-columns: 1.1fr 1fr 1fr;
+      grid-template-columns: repeat(3, 1fr);
       gap: 18px;
       margin-top: 36px;
     }
     .card {
-      background: var(--paper);
+      background: var(--white);
       padding: 26px 24px 28px;
-      min-height: 220px;
+      min-height: 200px;
       border-top: 3px solid var(--gold);
-    }
-    .card.feature {
-      background: var(--blue-deep);
-      color: #fff;
-      border-top-color: var(--gold);
-      min-height: 100%;
-    }
-    .card.feature p { color: rgba(255,255,255,0.78); }
-    .num {
-      font-size: 12px;
-      letter-spacing: 0.18em;
-      color: var(--gold);
-      margin-bottom: 28px;
     }
     .card h3 { margin: 0 0 10px; font-size: 22px; font-weight: 600; }
     .card p { margin: 0; color: var(--ink-soft); }
-    .work {
+    .projects { background: var(--white); }
+    .project-list {
+      display: grid;
+      gap: 18px;
+      margin-top: 32px;
+    }
+    .project {
+      border: 1px solid var(--line);
+      padding: 22px 24px;
+      background: var(--paper);
+    }
+    .project h3 { margin: 0 0 8px; font-size: 20px; }
+    .project .meta { font-size: 13px; letter-spacing: 0.04em; color: var(--gold-deep); margin-bottom: 8px; }
+    .affiliations {
+      background: var(--paper-2);
+    }
+    .aff-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 18px;
+      gap: 24px;
+      margin-top: 28px;
     }
-    .work figure { margin: 0; background: var(--white); }
-    .work img { width: 100%; height: 320px; object-fit: cover; }
-    .work figcaption { padding: 14px 16px 16px; font-size: 14px; color: var(--ink-soft); }
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-      margin-top: 34px;
+    .aff-card {
+      background: var(--white);
+      padding: 24px;
+      border-top: 3px solid var(--gold);
     }
-    .step {
-      padding-top: 16px;
-      border-top: 1px solid var(--ink);
-    }
-    .step b { display: block; margin-bottom: 8px; }
     .contact {
-      background:
-        linear-gradient(160deg, #123246 0%, #1c6288 70%);
+      background: linear-gradient(160deg, #123246 0%, #1c6288 70%);
       color: #fff;
     }
     .contact-grid {
@@ -362,25 +321,16 @@
       font-weight: 600;
       box-shadow: 0 10px 30px rgba(0,0,0,0.2);
     }
-    .note {
-      font-size: 13px;
-      color: var(--slate);
-      margin-top: 18px;
-    }
     @media (max-width: 860px) {
       .nav-links { display: none; }
-      .facts, .split, .service-grid, .work, .steps, .contact-grid { grid-template-columns: 1fr; }
-      .about-photo img, .work img { height: 240px; }
+      .facts, .split, .service-grid, .aff-grid, .contact-grid { grid-template-columns: 1fr; }
+      .about-photo img { height: 240px; }
       section { padding: 64px 18px; }
       h1 { max-width: none; }
     }
   </style>
 </head>
 <body>
-  <div class="sample-bar" id="sampleBar">
-    <span>Sample website prepared by <strong>Symmetra</strong> for Sekothobs. Not live yet — details can be corrected before anything is published.</span>
-    <button type="button" onclick="document.getElementById('sampleBar').remove()">Hide</button>
-  </div>
   <header>
     <div class="nav">
       <a class="brand" href="#top">
@@ -388,11 +338,12 @@
       </a>
       <nav class="nav-links">
         <a href="#about">About</a>
-        <a href="#services">Work</a>
-        <a href="#approach">Approach</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#affiliations">Affiliations</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="btn btn-gold" href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20a%20quote%20for%20a%20building%20job%20in%20Polokwane.">WhatsApp a quote</a>
+      <a class="btn btn-gold" href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20a%20quote%20for%20a%20building%20job.">WhatsApp a quote</a>
     </div>
   </header>
 
@@ -400,8 +351,8 @@
     <section class="hero" style="background-image:url('images/site.jpg')">
       <div class="hero-inner">
         <p class="eyebrow">Polokwane · Limpopo</p>
-        <h1>Built with a steady hand.</h1>
-        <p class="lede">Sekothobs is a black women-owned building contractor. New work, alterations, and the day-to-day management that keeps a site moving — from Palm Centre, Grobler Street.</p>
+        <h1>Construction with purpose.</h1>
+        <p class="lede">Wholly black female-owned contractor operating in construction, project management and civil works. Established 2015 by Sejabaledi Thobakgale to break gender stereotypes and empower communities.</p>
         <div class="hero-actions">
           <a class="btn btn-gold" href="#contact">Request a quote</a>
           <a class="btn btn-ghost" href="tel:+27823123461">082 312 3461</a>
@@ -415,8 +366,12 @@
         <strong>Black women-owned</strong>
       </div>
       <div class="fact">
-        <span>Leadership</span>
-        <strong>BTech Construction Management</strong>
+        <span>Established</span>
+        <strong>2015</strong>
+      </div>
+      <div class="fact">
+        <span>CIDB Grades</span>
+        <strong>1CE · 3GB · 1SQ · 3SO</strong>
       </div>
       <div class="fact">
         <span>Base</span>
@@ -428,74 +383,96 @@
       <div class="wrap split">
         <div>
           <p class="kicker">The company</p>
-          <h2>A contractor led from the drawings, not only the site.</h2>
-          <p class="muted">Sekothobs is listed as a building contractor in Polokwane. The director holds a BTech in Construction Management, and has studied toward an MSc in Project Management — the kind of training that shows up in programmes, cost control, and a site that does not drift.</p>
-          <p class="muted">The practice is based at Shop 3, Office 1, Palm Centre, 60 Grobler Street. Clients reach the office on 082 312 3461.</p>
-          <p class="sepedi">Re aga ka tlhokomelo.</p>
-          <p class="note">We build with care. Public details are thin — this page uses the company listing and the logo you sent. Project names, CIDB grade, and NHBRC status can be added once confirmed.</p>
+          <h2>Empowering communities through quality construction.</h2>
+          <p class="muted">Sekothobs is a wholly black female-owned company operating in construction, project management (low and upscale projects) and the civil-construction industry (maintenance and construction of infrastructure). Birthed in 2015 by Sejabaledi Thobakgale to inspire females to break through gender stereotypes and empower disadvantaged communities where projects are undertaken. The company’s main internal goal is an all-female executive membership.</p>
+          <p class="muted"><strong>Mission:</strong> Improve the standard of living by empowering disadvantaged communities through employment and skills development where projects are awarded. Improve the current standard of service delivery while upskilling and employing competitive employees.</p>
+          <p class="muted"><strong>Vision:</strong> Provide quality services in all main focus industries with safe methods, efficiency and value for the client’s money, delivering quality tailored services.</p>
         </div>
         <div class="about-photo">
-          <img src="images/detail.jpg" alt="Plaster and timber window detail in warm afternoon light" />
-          <span class="caption">Finish is the brief</span>
+          <img src="images/detail.jpg" alt="Construction detail" />
+          <span class="caption">Quality on every site</span>
         </div>
       </div>
     </section>
 
     <section class="services" id="services">
       <div class="wrap">
-        <p class="kicker">What the practice takes on</p>
-        <h2>Building work, held together.</h2>
+        <p class="kicker">Services rendered</p>
+        <h2>Construction, maintenance and project management.</h2>
         <div class="service-grid">
-          <article class="card feature">
-            <div class="num">01</div>
+          <article class="card">
             <h3>General building</h3>
-            <p>New houses and small commercial structures in and around Polokwane. Foundations, structure, brickwork, roof, and the finishes that close the job.</p>
+            <p>New houses, commercial structures, alterations, extensions and full project delivery.</p>
           </article>
           <article class="card">
-            <div class="num">02</div>
-            <h3>Alterations</h3>
-            <p>Extensions, remodelling, and repairs on buildings that are already lived in. Sequenced so the household or shop can keep operating.</p>
+            <h3>Maintenance & facilities</h3>
+            <p>Building, plumbing, ablution, thatching, light masts and ongoing facilities maintenance.</p>
           </article>
           <article class="card">
-            <div class="num">03</div>
             <h3>Project management</h3>
-            <p>Programme, trades, and cost watched from one desk. Useful when the client wants a builder who can also run the job.</p>
+            <p>Managing low and upscale projects with coordinated trades, programme control and skills transfer.</p>
           </article>
-        </div>
-        <div class="work" style="margin-top:18px">
-          <figure>
-            <img src="images/site.jpg" alt="House under construction in late light" />
-            <figcaption>Sample visual — not a Sekothobs project photograph. Swap in real site photos when you have them.</figcaption>
-          </figure>
-          <figure>
-            <img src="images/home.jpg" alt="Completed single-storey home at dusk" />
-            <figcaption>The standard the logo already implies: clean lines, warm material, nothing decorative for its own sake.</figcaption>
-          </figure>
         </div>
       </div>
     </section>
 
-    <section id="approach">
+    <section class="projects" id="projects">
       <div class="wrap">
-        <p class="kicker">How a job starts</p>
-        <h2>Four steps. No theatre.</h2>
-        <div class="steps">
-          <div class="step">
-            <b>01 · Call or WhatsApp</b>
-            <span class="muted">Tell us the stand, the building, and what has to change. A photo of the site helps.</span>
-          </div>
-          <div class="step">
-            <b>02 · Look</b>
-            <span class="muted">A site visit in Polokwane and nearby towns before a number is put on paper.</span>
-          </div>
-          <div class="step">
-            <b>03 · Quote</b>
-            <span class="muted">Scope, sequence, and a price you can hold against the work — not a verbal estimate.</span>
-          </div>
-          <div class="step">
-            <b>04 · Build</b>
-            <span class="muted">Trades coordinated, progress reported, snags closed before handover.</span>
-          </div>
+        <p class="kicker">Proof of evidence</p>
+        <h2>Current and previous projects.</h2>
+        <div class="project-list">
+          <article class="project">
+            <div class="meta">CURRENT · SANBI · 19 September 2024 · 5-year contract · R500 000</div>
+            <h3>Thatching maintenance & repairs</h3>
+            <p>Thatching maintenance and repairs, servicing of light masts and applying fire retardants on the thatched roofs at the Lowveld National Botanical Garden in Mbombela.</p>
+          </article>
+          <article class="project">
+            <div class="meta">CURRENT · SANAS · 11 September 2024 · 36-month contract · R31 398</div>
+            <h3>Office building maintenance</h3>
+            <p>Office building maintenance for 36 months, as and when required.</p>
+          </article>
+          <article class="project">
+            <div class="meta">PREVIOUS · UNISA Florida Campus · 22 Feb 2022 – 1 Jul 2022 · R1 546 415</div>
+            <h3>Building and plumbing maintenance</h3>
+            <p>Building and plumbing maintenance at Florida Campus for a period of 3 months.</p>
+          </article>
+          <article class="project">
+            <div class="meta">PREVIOUS · UNISA Solomon Mphahlele · 9 Mar 2023 – 16 Aug 2023 · R6 932 700</div>
+            <h3>Ablution maintenance</h3>
+            <p>Ablution maintenance at Solomon Mphahlele.</p>
+          </article>
+          <article class="project">
+            <div class="meta">PREVIOUS · UNISA Solomon Mahlangu · 22 Aug 2015 – 18 Dec 2015 · R6 086 950</div>
+            <h3>Fire correction & alterations</h3>
+            <p>Solomon Mahlangu fire correction for COC and alterations.</p>
+          </article>
+          <article class="project">
+            <div class="meta">PREVIOUS · Sefako Makgatho Health Sciences University · 2022 · R7 065 000</div>
+            <h3>Prefabricated ablution units</h3>
+            <p>Installation of prefabricated ablution units with plumbing and drainage connections.</p>
+          </article>
+          <article class="project">
+            <div class="meta">PREVIOUS · Sefako Makgatho Health Sciences University · 2024 · 1-year contract · R3 230 000</div>
+            <h3>General building & facilities maintenance</h3>
+            <p>General building and facilities maintenance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="affiliations" id="affiliations">
+      <div class="wrap">
+        <p class="kicker">Affiliations</p>
+        <h2>Registered and graded.</h2>
+        <div class="aff-grid">
+          <article class="aff-card">
+            <h3>CIDB</h3>
+            <p>1CE<br>3GB<br>1SQ<br>3SO</p>
+          </article>
+          <article class="aff-card">
+            <h3>PIRB</h3>
+            <p>Company ID: 39365<br>Registration No: 11328/25</p>
+          </article>
         </div>
       </div>
     </section>
@@ -504,13 +481,19 @@
       <div class="wrap contact-grid">
         <div>
           <p class="kicker" style="color:#f0c27a">Talk to the office</p>
-          <h2>Send the job. We will answer on WhatsApp.</h2>
+          <h2>Send the job. We will answer.</h2>
           <p class="addr">
             Sekothobs<br />
             Shop 3, Office 1, Palm Centre<br />
             60 Grobler Street<br />
-            Polokwane, 0699<br /><br />
-            <a href="tel:+27823123461">082 312 3461</a>
+            Polokwane<br /><br />
+            Cell: <a href="tel:+27823123461">082 312 3461</a><br />
+            Office: <a href="tel:+27872652919">087 265 2919</a><br />
+            Email: <a href="mailto:sejat@sekothobs.com">sejat@sekothobs.com</a>
+          </p>
+          <p class="addr" style="font-size:14px; margin-top:16px;">
+            Also: 2124 The Link Body Corporate, 14 11th Avenue, Rivonia, Johannesburg 2128<br />
+            Silverwoods Office Park, Building 2, Unit 8, Silverlakes Road, Hazeldean 0081
           </p>
         </div>
         <form id="quoteForm">
@@ -520,21 +503,21 @@
           </div>
           <div>
             <label for="area">Area</label>
-            <input id="area" name="area" placeholder="Polokwane, Seshego, Mankweng…" />
+            <input id="area" name="area" placeholder="Polokwane, Mbombela, Johannesburg…" />
           </div>
           <div>
             <label for="job">Job</label>
             <select id="job" name="job">
               <option>New building</option>
               <option>Alteration or extension</option>
-              <option>Repairs and maintenance</option>
+              <option>Maintenance</option>
               <option>Project management</option>
               <option>Not sure yet</option>
             </select>
           </div>
           <div>
             <label for="note">Notes</label>
-            <textarea id="note" name="note" placeholder="Size, timeline, anything already on the stand."></textarea>
+            <textarea id="note" name="note" placeholder="Scope, timeline, location."></textarea>
           </div>
           <button class="btn btn-gold" type="submit">Open WhatsApp with this quote</button>
         </form>
@@ -545,7 +528,7 @@
   <footer>
     <div class="foot">
       <span class="wordmark">SEKOTHOBS</span>
-      <span>Sample by Symmetra · lebo@symmetrasystems.co.za · Facts from the public Polokwane listing matching 082 312 3461.</span>
+      <span>Established 2015 · Black women-owned · CIDB graded</span>
     </div>
   </footer>
   <a class="wa" href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20to%20talk%20about%20a%20building%20job.">WhatsApp</a>

@@ -1,716 +1,490 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Sekothobs · Building contractors, Polokwane</title>
   <meta name="description" content="Sekothobs is a wholly black female-owned construction, project management and civil contractor. Established 2015. CIDB graded. Current and completed projects with SANBI, SANAS, UNISA and Sefako Makgatho." />
-  <meta name="theme-color" content="#123246" />
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <meta name="theme-color" content="#0a4d74" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Sekothobs" />
+  <meta property="og:url" content="https://sekothobs-sample.vercel.app/" />
   <meta property="og:title" content="Sekothobs · Building contractors, Polokwane" />
-  <meta property="og:description" content="Wholly black female-owned construction, project management and civil contractor. Established 2015. CIDB graded." />
-  <meta property="og:image" content="images/site.jpg" />
+  <meta property="og:description" content="Wholly black female-owned construction, maintenance and project management. Established 2015. CIDB graded." />
+  <meta property="og:image" content="https://sekothobs-sample.vercel.app/images/site.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sekothobs · Building contractors, Polokwane" />
-  <meta name="twitter:description" content="Wholly black female-owned construction, project management and civil contractor. Established 2015. CIDB graded." />
-  <meta name="twitter:image" content="images/site.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,460;8..60,560&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "name": "Sekothobs",
+    "foundingDate": "2015",
+    "founder": { "@type": "Person", "name": "Sejabaledi Thobakgale" },
+    "telephone": "+27823123461",
+    "email": "sejat@sekothobs.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop 3, Office 1, Palm Centre, 60 Grobler Street",
+      "addressLocality": "Polokwane",
+      "addressRegion": "Limpopo",
+      "addressCountry": "ZA"
+    }
+  }
+  </script>
   <style>
     :root {
-      --ink: #173044;
-      --ink-soft: #3d5364;
-      --blue: #1c6288;
-      --blue-deep: #123246;
-      --slate: #6d7c88;
-      --gold: #c7842a;
-      --gold-deep: #a66a1c;
-      --paper: #ffffff;
-      --paper-2: #f7f7f7;
-      --white: #ffffff;
-      --line: rgba(23, 48, 68, 0.12);
-      --shadow: 0 18px 50px rgba(18, 50, 70, 0.12);
+      color-scheme: light;
+      --blue: #0a4d74;
+      --blue-deep: #073853;
+      --blue-pale: #dcebf3;
+      --amber: #f0a02c;
+      --amber-hot: #ffb648;
+      --silver: #c3c9cd;
+      --ink: #0d2432;
+      --ink-soft: #47606f;
+      --line: #d3dde3;
+      --gutter: max(5vw, 18px);
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
-    }
-    :focus-visible {
-      outline: 2px solid var(--gold);
-      outline-offset: 2px;
-    }
+    * { box-sizing: border-box; min-width: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
     body {
       margin: 0;
+      background: #fff;
       color: var(--ink);
-      background: var(--paper);
-      font-family: "Outfit", system-ui, sans-serif;
-      font-size: 17px;
-      line-height: 1.55;
+      font: 17px/1.55 "Archivo", "Helvetica Neue", Arial, sans-serif;
+      overflow-x: clip;
     }
     img { max-width: 100%; display: block; }
     a { color: inherit; }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: #ffffff;
-      border-bottom: 1px solid var(--line);
-    }
-    .nav {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 8px 22px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      text-decoration: none;
-      background: #ffffff;
-      line-height: 0;
-    }
-    .brand img {
-      height: 72px;
-      width: auto;
-      background: #ffffff;
-      display: block;
-    }
-    .nav-links {
-      display: flex;
-      gap: 22px;
-      align-items: center;
-      font-size: 14px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-    .nav-links a { text-decoration: none; color: var(--ink-soft); position: relative; }
-    .nav-links a:hover { color: var(--ink); }
-    .nav-links a::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -6px;
-      width: 0;
-      height: 2px;
-      background: var(--gold);
-      transition: width 0.2s ease;
-    }
-    .nav-links a:hover::after { width: 100%; }
-    .nav-toggle {
-      display: none;
-      flex-direction: column;
-      justify-content: center;
-      gap: 5px;
-      width: 40px;
-      height: 40px;
-      border: 1px solid var(--line);
-      background: #fff;
-      border-radius: 8px;
-      cursor: pointer;
-      padding: 0;
-    }
-    .nav-toggle span {
-      display: block;
-      width: 18px;
-      height: 2px;
-      margin: 0 auto;
-      background: var(--ink);
-      transition: transform 0.2s ease, opacity 0.2s ease;
-    }
-    .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
-    .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    h1, h2, h3, p, ul, dl, dd, address { margin: 0; padding: 0; }
+    ul { list-style: none; }
+    address { font-style: normal; }
+    h1, h2 { font-weight: 700; font-stretch: 112%; letter-spacing: -0.03em; text-wrap: balance; }
+    h1 { font-size: clamp(42px, 5.6vw, 92px); line-height: 0.98; }
+    h2 { font-size: clamp(32px, 4.4vw, 62px); line-height: 1.04; }
+    h3 { font-size: 22px; font-weight: 650; line-height: 1.25; letter-spacing: -0.01em; }
+    :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+    .band { padding: clamp(72px, 9vw, 136px) var(--gutter); }
+    .in { max-width: 1728px; margin-inline: auto; }
+
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      text-decoration: none;
+      min-height: 52px;
+      padding: 0 26px;
       border: 0;
-      cursor: pointer;
+      border-radius: 6px;
+      background: var(--amber);
+      color: #1d1303;
       font: inherit;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      border-radius: 999px;
-      padding: 13px 20px;
+      font-weight: 650;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.15s;
     }
-    .btn-gold { background: var(--gold); color: #1b1408; }
-    .btn-gold:hover { background: #d39234; }
-    .btn-ghost {
-      background: transparent;
-      color: #fff;
-      border: 1px solid rgba(255,255,255,0.4);
-    }
-    .hero {
-      position: relative;
-      min-height: 88vh;
-      color: #fff;
-      display: grid;
-      align-items: end;
-      background: #102838 center 42% / cover no-repeat;
-      isolation: isolate;
-    }
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        linear-gradient(180deg, rgba(12, 28, 40, 0.25) 0%, rgba(12, 28, 40, 0.28) 40%, rgba(10, 24, 34, 0.88) 100%);
-      z-index: -1;
-    }
-    .hero-inner {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 72px 22px 56px;
-      width: 100%;
-    }
-    .eyebrow {
+    .btn:hover { background: var(--amber-hot); }
+    .btn.line { background: transparent; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.55); }
+    .btn.line:hover { background: rgba(255, 255, 255, 0.12); }
+
+    header { position: sticky; top: 0; z-index: 20; background: #fff; }
+    .bar {
+      height: 80px;
+      padding-inline: var(--gutter);
       display: flex;
       align-items: center;
-      gap: 12px;
-      letter-spacing: 0.28em;
-      text-transform: uppercase;
-      font-size: 12px;
-      color: #f0c27a;
-      margin-bottom: 18px;
+      gap: 36px;
     }
-    .eyebrow::before {
-      content: "";
-      width: 42px;
-      height: 1px;
-      background: var(--gold);
-    }
-    h1 {
-      font-family: "Source Serif 4", Georgia, serif;
-      font-weight: 460;
-      font-size: clamp(42px, 7vw, 86px);
-      line-height: 0.95;
-      letter-spacing: -0.03em;
-      margin: 0 0 18px;
-      max-width: 14ch;
-    }
-    .lede {
-      max-width: 42rem;
-      font-size: 18px;
-      color: rgba(255,255,255,0.86);
-      margin: 0 0 28px;
-    }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .facts {
-      max-width: 1120px;
-      margin: -28px auto 0;
-      padding: 0 22px;
+    .brand { margin-right: auto; flex: none; }
+    .brand img { height: 60px; width: auto; }
+    .links { display: flex; gap: 32px; }
+    .links a { text-decoration: none; font-weight: 550; padding: 10px 0; box-shadow: inset 0 0 0 var(--amber); transition: box-shadow 0.15s; }
+    .links a:hover { box-shadow: inset 0 -3px 0 var(--amber); }
+    .bar .btn { min-height: 46px; padding-inline: 20px; }
+    .menu { display: none; }
+
+    .hero { position: relative; background: var(--blue); color: #fff; overflow: hidden; }
+    .hero-text {
       position: relative;
       z-index: 2;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1px;
-      background: var(--line);
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow);
+      width: min(56%, 860px);
+      min-height: min(760px, calc(100svh - 80px));
+      padding: 64px 0 72px var(--gutter);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
     }
-    .fact {
-      background: var(--white);
-      padding: 22px 22px 20px;
-    }
-    .fact span {
-      display: block;
-      font-size: 12px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-deep);
-      margin-bottom: 6px;
-    }
-    .fact strong { font-weight: 600; font-size: 18px; }
-    section { padding: 88px 22px; }
-    .wrap { max-width: 1120px; margin: 0 auto; }
-    .split {
-      display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 56px;
-      align-items: start;
-    }
-    .kicker {
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      font-size: 12px;
-      color: var(--gold-deep);
-      margin: 0 0 12px;
-    }
-    h2 {
-      font-family: "Source Serif 4", Georgia, serif;
-      font-weight: 460;
-      font-size: clamp(32px, 4vw, 52px);
-      line-height: 1.05;
-      letter-spacing: -0.03em;
-      margin: 0 0 16px;
-    }
-    .muted { color: var(--ink-soft); }
-    .about-photo {
-      position: relative;
-    }
-    .about-photo img {
-      width: 100%;
-      height: 460px;
-      object-fit: cover;
-    }
-    .caption {
-      position: absolute;
-      left: 16px;
-      bottom: 16px;
-      background: rgba(18, 50, 70, 0.88);
-      color: #fff;
-      font-size: 12px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 8px 12px;
-    }
-    .services { background: var(--paper-2); }
-    .service-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-top: 36px;
-    }
-    .card {
-      background: var(--white);
-      padding: 26px 24px 28px;
-      min-height: 200px;
-      border-top: 3px solid var(--gold);
-    }
-    .card h3 { margin: 0 0 10px; font-size: 22px; font-weight: 600; }
-    .card p { margin: 0; color: var(--ink-soft); }
-    .projects { background: var(--white); }
-    .project-list {
-      display: grid;
-      gap: 18px;
-      margin-top: 32px;
-    }
-    .project {
-      border: 1px solid var(--line);
-      padding: 22px 24px;
-      background: var(--paper);
-    }
-    .project h3 { margin: 0 0 8px; font-size: 20px; }
-    .project .meta { font-size: 13px; letter-spacing: 0.04em; color: var(--gold-deep); margin-bottom: 8px; }
-    .affiliations {
-      background: var(--paper-2);
-    }
-    .aff-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      margin-top: 28px;
-    }
-    .aff-card {
-      background: var(--white);
-      padding: 24px;
-      border-top: 3px solid var(--gold);
-    }
-    .contact {
-      background: linear-gradient(160deg, #123246 0%, #1c6288 70%);
-      color: #fff;
-    }
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
-      gap: 48px;
-    }
-    .contact a { color: #f0c27a; }
-    form {
+    .hero-text p { font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; margin: 28px 0 36px; color: #e4f0f6; width: min(37vw, 520px); }
+    .acts { display: flex; flex-wrap: wrap; gap: 12px; }
+    .pic { position: absolute; inset: 0 0 0 40%; }
+    .pic img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; clip-path: url(#cut-wide); }
+    .pic svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .tall { display: none; }
+
+    .clients { border-bottom: 1px solid var(--line); padding: 30px var(--gutter); }
+    .clients ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 32px; }
+    .clients b { display: block; font-size: 24px; font-weight: 750; font-stretch: 112%; letter-spacing: -0.02em; color: var(--blue); line-height: 1.2; }
+    .clients span { font-size: 15px; color: var(--ink-soft); line-height: 1.35; display: block; }
+
+    .head { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px 64px; align-items: end; }
+    .head p { color: var(--ink-soft); }
+
+    .filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 44px 0 20px; }
+    .filter button {
+      min-height: 44px;
+      padding: 0 18px;
+      border: 1.5px solid var(--line);
+      border-radius: 6px;
       background: #fff;
       color: var(--ink);
-      padding: 28px;
-      display: grid;
-      gap: 12px;
-    }
-    label { font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate); }
-    input, select, textarea {
-      width: 100%;
-      border: 1px solid var(--line);
-      background: var(--paper);
       font: inherit;
-      padding: 12px 12px;
-      color: var(--ink);
+      font-size: 16px;
+      font-weight: 550;
+      cursor: pointer;
     }
-    textarea { min-height: 110px; resize: vertical; }
-    .addr { margin-top: 22px; color: rgba(255,255,255,0.82); }
-    footer {
-      padding: 28px 22px 90px;
-      background: #0e2432;
-      color: rgba(255,255,255,0.7);
-      font-size: 14px;
-    }
-    .foot {
-      max-width: 1120px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-    .wordmark {
-      letter-spacing: 0.42em;
-      font-size: 13px;
-      color: #fff;
-    }
-    .wa {
-      position: fixed;
-      right: 16px;
-      bottom: 16px;
-      z-index: 30;
-      background: #1f8f4e;
-      color: #fff;
-      text-decoration: none;
-      border-radius: 999px;
-      padding: 14px 18px;
-      font-weight: 600;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-    }
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.6s ease, transform 0.6s ease;
-    }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .leadership { background: var(--white); }
-    .leader-card {
+    .filter button:hover { border-color: var(--blue); }
+    .filter button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+    .job {
       display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 28px;
-      align-items: center;
-      margin-top: 36px;
-      padding: 32px;
-      background: var(--paper-2);
-      border-left: 3px solid var(--gold);
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: 8px 48px;
+      padding: 26px 0;
+      border-top: 1px solid var(--line);
     }
-    .leader-avatar {
-      width: 92px;
-      height: 92px;
-      border-radius: 999px;
-      background: linear-gradient(160deg, #123246 0%, #1c6288 70%);
-      color: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: "Source Serif 4", Georgia, serif;
-      font-size: 32px;
-      flex-shrink: 0;
+    .job:last-child { border-bottom: 1px solid var(--line); }
+    .job[hidden] { display: none; }
+    .job p { color: var(--ink-soft); margin-top: 6px; max-width: 34em; }
+    .who b { display: block; font-weight: 650; }
+    .who span { color: var(--ink-soft); font-size: 16px; }
+    .job h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+    .now { padding: 2px 9px; border-radius: 4px; background: var(--amber); color: #1d1303; font-size: 14px; font-weight: 650; letter-spacing: 0; }
+    .val b { display: block; font-size: 26px; font-weight: 700; font-stretch: 108%; letter-spacing: -0.02em; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .val i { display: block; height: 10px; margin-top: 10px; background: var(--blue-pale); }
+    .val i::before { content: ""; display: block; height: 100%; width: max(var(--w), 3px); background: var(--blue); }
+    .job.live .val i::before { background: var(--amber); }
+
+    .services { background: var(--blue-pale); }
+    .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 48px; margin-top: 56px; }
+    .trio > div { display: grid; grid-template-rows: subgrid; grid-row: span 3; }
+    .trio h3 { font-size: 28px; font-weight: 700; font-stretch: 108%; letter-spacing: -0.02em; }
+    .trio p { margin: 10px 0 22px; color: var(--ink-soft); }
+    .trio li { padding: 13px 0; border-top: 1px solid #b4cddb; font-weight: 550; }
+
+    .company .in { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px clamp(40px, 7vw, 112px); align-items: center; }
+    .shot { position: relative; aspect-ratio: 4 / 5; }
+    .shot img { width: 100%; height: 100%; object-fit: cover; object-position: 72% 50%; clip-path: url(#cut-shot); }
+    .shot svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .company .lead { font-size: 20px; line-height: 1.5; margin: 28px 0 36px; }
+    .aims { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
+    .aims h3 { margin-bottom: 8px; }
+    .aims p { color: var(--ink-soft); }
+
+    .reg { background: var(--blue-deep); color: #fff; }
+    .reg .head p { color: #b9d0dc; }
+    .grades { display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px; margin-top: 56px; }
+    .grades dt { font-size: clamp(36px, 4vw, 58px); font-weight: 750; font-stretch: 116%; letter-spacing: -0.03em; line-height: 1; color: var(--amber); }
+    .grades dd { margin-top: 14px; line-height: 1.4; color: #dbe8ef; }
+
+    .contact .in { display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px clamp(40px, 7vw, 112px); align-items: start; }
+    .reach { margin: 32px 0 40px; display: grid; gap: 2px; }
+    .reach a { font-size: clamp(21px, 2vw, 27px); font-weight: 650; letter-spacing: -0.01em; text-decoration-color: var(--amber); text-decoration-thickness: 3px; text-underline-offset: 6px; justify-self: start; padding: 8px 0; overflow-wrap: anywhere; }
+    .reach a:hover { color: var(--blue); }
+    .offices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; font-size: 16px; }
+    .offices h3 { font-size: 17px; margin-bottom: 4px; }
+    .offices address { color: var(--ink-soft); }
+    form { background: var(--blue); color: #fff; border-radius: 10px; padding: clamp(24px, 3vw, 44px); display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    form > .wide { grid-column: 1 / -1; }
+    label { display: block; font-weight: 600; margin-bottom: 7px; }
+    input, select, textarea { width: 100%; min-height: 52px; padding: 13px 14px; border: 0; border-radius: 6px; background: #fff; color: var(--ink); font: inherit; }
+    ::placeholder { color: #60757f; opacity: 1; }
+    textarea { min-height: 128px; resize: vertical; display: block; }
+    form .btn { width: 100%; min-height: 58px; }
+    form small { font-size: 15px; color: #d3e4ed; }
+
+    footer { background: var(--blue-deep); color: #c6d9e3; padding: 44px var(--gutter); font-size: 16px; }
+    footer .in { display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; align-items: baseline; }
+    footer b { color: #fff; font-size: 22px; font-weight: 700; font-stretch: 116%; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 4px 26px; }
+    footer a { text-decoration: none; padding: 8px 0; }
+    footer a:hover { color: #fff; text-decoration: underline; }
+    .dock { display: none; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .sweep { animation: sweep 1s cubic-bezier(0.3, 0.7, 0.2, 1); }
+      @keyframes sweep { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
     }
-    .leader-card blockquote {
-      margin: 0 0 10px;
-      font-family: "Source Serif 4", Georgia, serif;
-      font-size: 22px;
-      line-height: 1.4;
-      color: var(--ink);
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
     }
-    .leader-card cite {
-      font-style: normal;
-      font-size: 14px;
-      color: var(--gold-deep);
-      letter-spacing: 0.04em;
-    }
-    .gallery { background: var(--paper-2); }
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-top: 36px;
-    }
-    .gallery-item {
-      position: relative;
-      overflow: hidden;
-      height: 260px;
-      background: var(--ink);
-    }
-    .gallery-item img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.5s ease;
-    }
-    .gallery-item:hover img { transform: scale(1.06); }
-    .gallery-item span {
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      padding: 10px 14px;
-      background: linear-gradient(0deg, rgba(10,24,34,0.82), transparent);
-      color: #fff;
-      font-size: 13px;
-      letter-spacing: 0.04em;
-    }
-    @media (max-width: 860px) {
-      .nav-toggle { display: flex; }
-      .nav > .btn-gold { display: none; }
-      .nav-links {
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        background: #fff;
-        border-bottom: 1px solid var(--line);
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0;
-        padding: 0;
-        max-height: 0;
-        overflow: hidden;
-        box-shadow: var(--shadow);
-        transition: max-height 0.25s ease;
+
+    @media (max-width: 1020px) {
+      .menu {
+        display: grid;
+        place-content: center;
+        gap: 6px;
+        width: 48px;
+        height: 48px;
+        margin-right: -10px;
+        border: 0;
+        background: none;
+        cursor: pointer;
       }
-      .nav-links.open { max-height: min(80vh, 480px); overflow-y: auto; }
-      .nav-links a { width: 100%; padding: 14px 22px; border-bottom: 1px solid var(--line); }
-      .nav-links a::after { display: none; }
-      .facts, .split, .service-grid, .aff-grid, .contact-grid, .gallery-grid { grid-template-columns: 1fr; }
-      .leader-card { grid-template-columns: 1fr; text-align: center; }
-      .leader-avatar { margin: 0 auto; }
-      .about-photo img { height: 240px; }
-      section { padding: 64px 18px; }
-      h1 { max-width: none; }
+      .menu span { width: 26px; height: 3px; background: var(--ink); transition: transform 0.2s; }
+      .menu[aria-expanded="true"] span:first-child { transform: translateY(4.5px) rotate(45deg); }
+      .menu[aria-expanded="true"] span:last-child { transform: translateY(-4.5px) rotate(-45deg); }
+      .bar { gap: 14px; }
+      .acts { flex-direction: column; }
+      .links {
+        position: absolute;
+        inset: 100% 0 auto;
+        flex-direction: column;
+        gap: 0;
+        padding: 4px var(--gutter) 24px;
+        background: #fff;
+        box-shadow: 0 24px 40px rgba(7, 56, 83, 0.18);
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-8px);
+        transition: opacity 0.18s, transform 0.18s, visibility 0.18s;
+      }
+      .links.open { visibility: visible; opacity: 1; transform: none; }
+      .links a { font-size: 24px; font-weight: 650; padding: 15px 0; border-bottom: 1px solid var(--line); }
+      .grades { grid-template-columns: repeat(3, 1fr); }
+      .trio { gap: 0 32px; }
+      .contact .in, .company .in { grid-template-columns: 1fr; }
+      .shot { aspect-ratio: 3 / 2; }
+      .shot img { object-position: 50% 60%; }
+    }
+    @media (max-width: 760px) {
+      body { padding-bottom: 68px; }
+      .bar { height: 70px; }
+      .brand img { height: 52px; }
+      .bar .btn { display: none; }
+      .hero-text { width: auto; min-height: 0; padding: 48px var(--gutter) 0; }
+      .hero-text p { margin: 22px 0 28px; width: auto; }
+      .acts { flex-direction: row; }
+      .pic { position: relative; inset: auto; height: 380px; margin-top: -36px; }
+      .pic img { clip-path: url(#cut-tall); object-position: 35% 50%; }
+      .wide-art { display: none; }
+      .tall { display: block; }
+      .clients ul { grid-template-columns: 1fr 1fr; }
+      .head, .trio { grid-template-columns: 1fr; }
+      .trio { margin-top: 40px; }
+      .trio > div + div { margin-top: 48px; }
+      .job { grid-template-columns: 1fr; gap: 14px; }
+      .aims { grid-template-columns: 1fr; }
+      .grades { grid-template-columns: 1fr 1fr; margin-top: 40px; }
+      .offices { grid-template-columns: 1fr; }
+      form { grid-template-columns: 1fr; margin-inline: calc(var(--gutter) * -1 + 8px); }
+      .dock {
+        position: fixed;
+        inset: auto 0 0;
+        z-index: 15;
+        display: grid;
+        grid-template-columns: 1fr 1.4fr;
+        background: #fff;
+        box-shadow: 0 -6px 24px rgba(7, 56, 83, 0.16);
+        padding: 8px 8px max(8px, env(safe-area-inset-bottom));
+        gap: 8px;
+      }
+      .dock .btn.line { color: var(--blue); box-shadow: inset 0 0 0 1.5px var(--blue); }
     }
   </style>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <clipPath id="cut-wide" clipPathUnits="objectBoundingBox"><path d="M.46 0C.2 .24 .08 .62 .2 1H1V0Z" /></clipPath>
+      <clipPath id="cut-tall" clipPathUnits="objectBoundingBox"><path d="M0 .42C.36 .4 .74 .26 1 0V1H0Z" /></clipPath>
+      <clipPath id="cut-shot" clipPathUnits="objectBoundingBox"><path d="M0 0H1V.7C.72 .92 .36 1 0 .96Z" /></clipPath>
+    </defs>
+  </svg>
+
   <header>
-    <div class="nav">
-      <a class="brand" href="#top">
-        <img src="images/logo.png" alt="Sekothobs SKT logo" />
-      </a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#leadership">Leadership</a>
-        <a href="#services">Services</a>
+    <div class="bar">
+      <a class="brand" href="#top"><img src="images/logo.png" width="400" height="342" alt="Sekothobs home" /></a>
+      <nav class="links" id="links" aria-label="Main">
         <a href="#projects">Projects</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#affiliations">Affiliations</a>
+        <a href="#services">Services</a>
+        <a href="#company">Company</a>
+        <a href="#registration">Registration</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="btn btn-gold" href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20a%20quote%20for%20a%20building%20job.">WhatsApp a quote</a>
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
+      <a class="btn" href="#contact">Request a quote</a>
+      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu"><span></span><span></span></button>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero" style="background-image:url('images/site.jpg')">
-      <div class="hero-inner">
-        <p class="eyebrow">Polokwane · Limpopo</p>
+    <section class="hero">
+      <div class="hero-text">
         <h1>Construction with purpose.</h1>
-        <p class="lede">Wholly black female-owned contractor operating in construction, project management and civil works. Established 2015 by Sejabaledi Thobakgale to break gender stereotypes and empower communities.</p>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="#contact">Request a quote</a>
-          <a class="btn btn-ghost" href="tel:+27823123461">082 312 3461</a>
+        <p>Building, maintenance and civil works for universities, public institutions and private clients. Wholly black female-owned, based in Polokwane since 2015.</p>
+        <div class="acts">
+          <a class="btn" href="#contact">Request a quote</a>
+          <a class="btn line" href="tel:+27823123461">Call 082 312 3461</a>
+        </div>
+      </div>
+      <div class="pic">
+        <img src="images/site.jpg" width="1920" height="1280" alt="Two-storey brick building under scaffolding" fetchpriority="high" />
+        <svg class="sweep wide-art" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="#c3c9cd" d="M.4 0C.1 .26 -.02 .66 .13 1H.155C.02 .66 .13 .26 .4 0Z" />
+          <path fill="#f0a02c" d="M.47 0C.14 .24 .02 .62 .17 1H.215C.09 .62 .21 .24 .47 0Z" />
+        </svg>
+        <svg class="tall" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="#c3c9cd" d="M0 .3C.4 .3 .76 .16 1 -.08C.76 .2 .4 .34 0 .33Z" />
+          <path fill="#f0a02c" d="M0 .36C.36 .35 .74 .2 1 -.02V.01C.74 .28 .36 .43 0 .44Z" />
+        </svg>
+      </div>
+    </section>
+
+    <section class="clients" aria-label="Clients">
+      <ul class="in">
+        <li><b>UNISA</b><span>University of South Africa</span></li>
+        <li><b>Sefako Makgatho</b><span>Health Sciences University</span></li>
+        <li><b>SANBI</b><span>South African National Biodiversity Institute</span></li>
+        <li><b>SANAS</b><span>South African National Accreditation System</span></li>
+      </ul>
+    </section>
+
+    <section class="band" id="projects">
+      <div class="in">
+        <div class="head">
+          <h2>R25.4 million in contracts, two running now.</h2>
+          <p>Seven contracts for four public institutions, from thatched roofs in Mbombela to prefabricated ablution units. Bars compare contract value.</p>
+        </div>
+        <div class="filter" role="group" aria-label="Filter projects">
+          <button type="button" data-show="all" aria-pressed="true">All 7</button>
+          <button type="button" data-show="live" aria-pressed="false">Current 2</button>
+          <button type="button" data-show="done" aria-pressed="false">Completed 5</button>
+        </div>
+        <div id="jobs">
+          <article class="job live">
+            <div><h3>Thatching maintenance and repairs <span class="now">Current</span></h3><p>Thatch repairs, light mast servicing and fire retardant on the thatched roofs at the Lowveld National Botanical Garden, Mbombela.</p></div>
+            <div class="who"><b>SANBI</b><span>From 19 September 2024, 5 years</span></div>
+            <div class="val" style="--w:7.1%"><b>R500 000</b><i></i></div>
+          </article>
+          <article class="job live">
+            <div><h3>Office building maintenance <span class="now">Current</span></h3><p>Maintenance as and when required.</p></div>
+            <div class="who"><b>SANAS</b><span>From 11 September 2024, 36 months</span></div>
+            <div class="val" style="--w:.4%"><b>R31 398</b><i></i></div>
+          </article>
+          <article class="job done">
+            <div><h3>General building and facilities maintenance</h3><p>One-year campus maintenance contract.</p></div>
+            <div class="who"><b>Sefako Makgatho University</b><span>2024, 1 year</span></div>
+            <div class="val" style="--w:45.7%"><b>R3 230 000</b><i></i></div>
+          </article>
+          <article class="job done">
+            <div><h3>Ablution maintenance</h3><p>Ablution facilities at Solomon Mphahlele.</p></div>
+            <div class="who"><b>UNISA</b><span>9 March to 16 August 2023</span></div>
+            <div class="val" style="--w:98.1%"><b>R6 932 700</b><i></i></div>
+          </article>
+          <article class="job done">
+            <div><h3>Prefabricated ablution units</h3><p>Installation with plumbing and drainage connections.</p></div>
+            <div class="who"><b>Sefako Makgatho University</b><span>2022</span></div>
+            <div class="val" style="--w:100%"><b>R7 065 000</b><i></i></div>
+          </article>
+          <article class="job done">
+            <div><h3>Building and plumbing maintenance</h3><p>Florida Campus.</p></div>
+            <div class="who"><b>UNISA</b><span>22 February to 1 July 2022</span></div>
+            <div class="val" style="--w:21.9%"><b>R1 546 415</b><i></i></div>
+          </article>
+          <article class="job done">
+            <div><h3>Fire correction and alterations</h3><p>Corrections for certificate of compliance, and alterations, at Solomon Mahlangu.</p></div>
+            <div class="who"><b>UNISA</b><span>22 August to 18 December 2015</span></div>
+            <div class="val" style="--w:86.2%"><b>R6 086 950</b><i></i></div>
+          </article>
         </div>
       </div>
     </section>
 
-    <div class="facts">
-      <div class="fact">
-        <span>Ownership</span>
-        <strong>Black women-owned</strong>
-      </div>
-      <div class="fact">
-        <span>Established</span>
-        <strong>2015</strong>
-      </div>
-      <div class="fact">
-        <span>CIDB Grades</span>
-        <strong>1CE · 3GB · 1SQ · 3SO</strong>
-      </div>
-      <div class="fact">
-        <span>Base</span>
-        <strong>Palm Centre, Polokwane</strong>
-      </div>
-    </div>
-
-    <section id="about" class="reveal">
-      <div class="wrap split">
-        <div>
-          <p class="kicker">The company</p>
-          <h2>Empowering communities through quality construction.</h2>
-          <p class="muted">Sekothobs is a wholly black female-owned company operating in construction, project management (low and upscale projects) and the civil-construction industry (maintenance and construction of infrastructure). Birthed in 2015 by Sejabaledi Thobakgale to inspire females to break through gender stereotypes and empower disadvantaged communities where projects are undertaken. The company’s main internal goal is an all-female executive membership.</p>
-          <p class="muted"><strong>Mission:</strong> Improve the standard of living by empowering disadvantaged communities through employment and skills development where projects are awarded. Improve the current standard of service delivery while upskilling and employing competitive employees.</p>
-          <p class="muted"><strong>Vision:</strong> Provide quality services in all main focus industries with safe methods, efficiency and value for the client’s money, delivering quality tailored services.</p>
-        </div>
-        <div class="about-photo">
-          <img src="images/detail.jpg" alt="Construction detail" />
-          <span class="caption">Quality on every site</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="leadership reveal" id="leadership">
-      <div class="wrap">
-        <p class="kicker">Leadership</p>
-        <h2>Founded to change who gets to build.</h2>
-        <div class="leader-card">
-          <div class="leader-avatar" aria-hidden="true">ST</div>
+    <section class="band services" id="services">
+      <div class="in">
+        <h2>What we take on</h2>
+        <div class="trio">
           <div>
-            <blockquote>Sejabaledi Thobakgale founded Sekothobs in 2015 to open construction leadership to women and to channel the jobs and skills created by every project back into the communities where the work happens. That goal still drives the company's push toward an all-female executive team.</blockquote>
-            <cite>Sejabaledi Thobakgale &middot; Founder, Sekothobs &middot; 2015</cite>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="services reveal" id="services">
-      <div class="wrap">
-        <p class="kicker">Services rendered</p>
-        <h2>Construction, maintenance and project management.</h2>
-        <div class="service-grid">
-          <article class="card">
             <h3>General building</h3>
-            <p>New houses, commercial structures, alterations, extensions and full project delivery.</p>
-          </article>
-          <article class="card">
-            <h3>Maintenance & facilities</h3>
-            <p>Building, plumbing, ablution, thatching, light masts and ongoing facilities maintenance.</p>
-          </article>
-          <article class="card">
+            <p>Full project delivery, from new structures to changes on existing ones.</p>
+            <ul><li>New houses</li><li>Commercial structures</li><li>Alterations</li><li>Extensions</li></ul>
+          </div>
+          <div>
+            <h3>Maintenance and facilities</h3>
+            <p>Repairs and ongoing facilities maintenance.</p>
+            <ul><li>Building and plumbing</li><li>Ablution facilities</li><li>Thatching</li><li>Light masts</li></ul>
+          </div>
+          <div>
             <h3>Project management</h3>
-            <p>Managing low and upscale projects with coordinated trades, programme control and skills transfer.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="projects reveal" id="projects">
-      <div class="wrap">
-        <p class="kicker">Proof of evidence</p>
-        <h2>Current and previous projects.</h2>
-        <div class="project-list">
-          <article class="project">
-            <div class="meta">CURRENT · SANBI · 19 September 2024 · 5-year contract · R500 000</div>
-            <h3>Thatching maintenance & repairs</h3>
-            <p>Thatching maintenance and repairs, servicing of light masts and applying fire retardants on the thatched roofs at the Lowveld National Botanical Garden in Mbombela.</p>
-          </article>
-          <article class="project">
-            <div class="meta">CURRENT · SANAS · 11 September 2024 · 36-month contract · R31 398</div>
-            <h3>Office building maintenance</h3>
-            <p>Office building maintenance for 36 months, as and when required.</p>
-          </article>
-          <article class="project">
-            <div class="meta">PREVIOUS · UNISA Florida Campus · 22 Feb 2022 – 1 Jul 2022 · R1 546 415</div>
-            <h3>Building and plumbing maintenance</h3>
-            <p>Building and plumbing maintenance at Florida Campus for a period of 3 months.</p>
-          </article>
-          <article class="project">
-            <div class="meta">PREVIOUS · UNISA Solomon Mphahlele · 9 Mar 2023 – 16 Aug 2023 · R6 932 700</div>
-            <h3>Ablution maintenance</h3>
-            <p>Ablution maintenance at Solomon Mphahlele.</p>
-          </article>
-          <article class="project">
-            <div class="meta">PREVIOUS · UNISA Solomon Mahlangu · 22 Aug 2015 – 18 Dec 2015 · R6 086 950</div>
-            <h3>Fire correction & alterations</h3>
-            <p>Solomon Mahlangu fire correction for COC and alterations.</p>
-          </article>
-          <article class="project">
-            <div class="meta">PREVIOUS · Sefako Makgatho Health Sciences University · 2022 · R7 065 000</div>
-            <h3>Prefabricated ablution units</h3>
-            <p>Installation of prefabricated ablution units with plumbing and drainage connections.</p>
-          </article>
-          <article class="project">
-            <div class="meta">PREVIOUS · Sefako Makgatho Health Sciences University · 2024 · 1-year contract · R3 230 000</div>
-            <h3>General building & facilities maintenance</h3>
-            <p>General building and facilities maintenance.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="gallery reveal" id="gallery">
-      <div class="wrap">
-        <p class="kicker">On site</p>
-        <h2>A look at the work.</h2>
-        <div class="gallery-grid">
-          <div class="gallery-item">
-            <img src="images/home.jpg" alt="Completed residential build at dusk" loading="lazy" decoding="async" />
-            <span>Completed build</span>
-          </div>
-          <div class="gallery-item">
-            <img src="images/site.jpg" alt="Active construction site" loading="lazy" decoding="async" />
-            <span>Active site</span>
-          </div>
-          <div class="gallery-item">
-            <img src="images/detail.jpg" alt="Finishing detail on a build" loading="lazy" decoding="async" />
-            <span>Finish detail</span>
+            <p>Low and upscale projects, and civil infrastructure work.</p>
+            <ul><li>Coordinated trades</li><li>Programme control</li><li>Skills transfer</li><li>Civil construction</li></ul>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="affiliations reveal" id="affiliations">
-      <div class="wrap">
-        <p class="kicker">Affiliations</p>
-        <h2>Registered and graded.</h2>
-        <div class="aff-grid">
-          <article class="aff-card">
-            <h3>CIDB</h3>
-            <p>1CE<br>3GB<br>1SQ<br>3SO</p>
-          </article>
-          <article class="aff-card">
-            <h3>PIRB</h3>
-            <p>Company ID: 39365<br>Registration No: 11328/25</p>
-          </article>
+    <section class="band company" id="company">
+      <div class="in">
+        <div class="shot">
+          <img src="images/detail.jpg" width="900" height="604" alt="Timber window set in a plastered wall" loading="lazy" />
+          <svg viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"><path fill="#f0a02c" d="M0 .96C.36 1 .72 .92 1 .7V.735C.72 .96 .36 1.03 0 .985Z" /></svg>
         </div>
-      </div>
-    </section>
-
-    <section class="contact reveal" id="contact">
-      <div class="wrap contact-grid">
         <div>
-          <p class="kicker" style="color:#f0c27a">Talk to the office</p>
+          <h2>Started by a woman, to bring more women into construction.</h2>
+          <p class="lead">Sejabaledi Thobakgale founded Sekothobs in 2015 to break gender stereotypes in the trade and to empower the disadvantaged communities where projects are undertaken. The company is working towards an all-female executive.</p>
+          <div class="aims">
+            <div><h3>Our mission</h3><p>Improve living standards through employment and skills development where projects are awarded, and raise the standard of service delivery.</p></div>
+            <div><h3>Our vision</h3><p>Quality, tailored services in every field we work in, with safe methods, efficiency and value for the client’s money.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band reg" id="registration">
+      <div class="in">
+        <div class="head">
+          <h2>Registered and graded</h2>
+          <p>Construction Industry Development Board gradings, and Plumbing Industry Registration Board company ID 39365, registration 11328/25.</p>
+        </div>
+        <dl class="grades">
+          <div><dt>3GB</dt><dd>CIDB grade 3, general building</dd></div>
+          <div><dt>3SO</dt><dd>CIDB grade 3, water supply and drainage for buildings</dd></div>
+          <div><dt>1CE</dt><dd>CIDB grade 1, civil engineering</dd></div>
+          <div><dt>1SQ</dt><dd>CIDB grade 1, steel security fencing and precast concrete</dd></div>
+          <div><dt>PIRB</dt><dd>Registered plumbing company</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="band contact" id="contact">
+      <div class="in">
+        <div>
           <h2>Send the job. We will answer.</h2>
-          <p class="addr">
-            Sekothobs<br />
-            Shop 3, Office 1, Palm Centre<br />
-            60 Grobler Street<br />
-            Polokwane<br /><br />
-            Cell: <a href="tel:+27823123461">082 312 3461</a><br />
-            Office: <a href="tel:+27872652919">087 265 2919</a><br />
-            Email: <a href="mailto:sejat@sekothobs.com">sejat@sekothobs.com</a>
-          </p>
-          <p class="addr" style="font-size:14px; margin-top:16px;">
-            <strong>Pretoria office</strong><br />
-            Silverwoods Office Park<br />
-            Building 2, Office 8<br />
-            Silverlakes Drive<br />
-            Silverlakes, 0081
-          </p>
-          <p class="addr" style="font-size:14px; margin-top:12px;">
-            <strong>Stellenbosch office</strong><br />
-            Office F2A, 1 Rand Road<br />
-            Plankenburg<br />
-            Stellenbosch, 7600
-          </p>
+          <div class="reach">
+            <a href="tel:+27823123461">082 312 3461</a>
+            <a href="tel:+27872652919">087 265 2919</a>
+            <a href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20to%20talk%20about%20a%20building%20job.">WhatsApp us</a>
+            <a href="mailto:sejat@sekothobs.com">sejat@sekothobs.com</a>
+          </div>
+          <div class="offices">
+            <div><h3>Polokwane</h3><address>Shop 3, Office 1<br />Palm Centre<br />60 Grobler Street</address></div>
+            <div><h3>Pretoria</h3><address>Building 2, Office 8<br />Silverwoods Office Park<br />Silverlakes Drive<br />Silverlakes, 0081</address></div>
+            <div><h3>Stellenbosch</h3><address>Office F2A<br />1 Rand Road<br />Plankenburg, 7600</address></div>
+          </div>
         </div>
         <form id="quoteForm">
-          <div>
-            <label for="name">Name</label>
-            <input id="name" name="name" required placeholder="Your name" />
-          </div>
-          <div>
-            <label for="area">Area</label>
-            <input id="area" name="area" placeholder="Polokwane, Mbombela, Johannesburg…" />
-          </div>
-          <div>
-            <label for="job">Job</label>
+          <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required /></div>
+          <div><label for="area">Area</label><input id="area" name="area" placeholder="Polokwane, Mbombela…" /></div>
+          <div class="wide">
+            <label for="job">Type of job</label>
             <select id="job" name="job">
               <option>New building</option>
               <option>Alteration or extension</option>
@@ -719,63 +493,69 @@
               <option>Not sure yet</option>
             </select>
           </div>
-          <div>
-            <label for="note">Notes</label>
-            <textarea id="note" name="note" placeholder="Scope, timeline, location."></textarea>
-          </div>
-          <button class="btn btn-gold" type="submit">Open WhatsApp with this quote</button>
+          <div class="wide"><label for="note">About the job</label><textarea id="note" name="note" placeholder="Scope, timeline, location"></textarea></div>
+          <button class="btn wide" type="submit">Send on WhatsApp</button>
+          <small class="wide">Opens WhatsApp with your details filled in. Nothing is sent until you press send there.</small>
         </form>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="foot">
-      <span class="wordmark">SEKOTHOBS</span>
-      <span>Established 2015 · Black women-owned · CIDB graded</span>
+    <div class="in">
+      <b>Sekothobs</b>
+      <nav aria-label="Footer">
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#company">Company</a>
+        <a href="#registration">Registration</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <span>Black women-owned. Established 2015.</span>
     </div>
   </footer>
-  <a class="wa" href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20to%20talk%20about%20a%20building%20job.">WhatsApp</a>
+
+  <div class="dock">
+    <a class="btn line" href="tel:+27823123461">Call</a>
+    <a class="btn" href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20to%20talk%20about%20a%20building%20job.">WhatsApp</a>
+  </div>
+
   <script>
-    var navToggle = document.getElementById("navToggle");
-    var navLinks = document.getElementById("navLinks");
-    navToggle.addEventListener("click", function () {
-      var open = navLinks.classList.toggle("open");
-      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    const menu = document.getElementById("menu");
+    const links = document.getElementById("links");
+    const setMenu = (open) => {
+      links.classList.toggle("open", open);
+      menu.setAttribute("aria-expanded", open);
+    };
+    menu.addEventListener("click", () => setMenu(!links.classList.contains("open")));
+    links.addEventListener("click", () => setMenu(false));
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && links.classList.contains("open")) {
+        setMenu(false);
+        menu.focus();
+      }
     });
-    navLinks.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        navLinks.classList.remove("open");
-        navToggle.setAttribute("aria-expanded", "false");
+
+    const filters = document.querySelectorAll("[data-show]");
+    filters.forEach((button) => button.addEventListener("click", () => {
+      const show = button.dataset.show;
+      filters.forEach((b) => b.setAttribute("aria-pressed", b === button));
+      document.querySelectorAll(".job").forEach((job) => {
+        job.hidden = show !== "all" && !job.classList.contains(show);
       });
-    });
+    }));
 
-    var reveals = document.querySelectorAll(".reveal");
-    if ("IntersectionObserver" in window) {
-      var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12 });
-      reveals.forEach(function (el) { observer.observe(el); });
-    } else {
-      reveals.forEach(function (el) { el.classList.add("is-visible"); });
-    }
-
-    document.getElementById("quoteForm").addEventListener("submit", function (e) {
+    document.getElementById("quoteForm").addEventListener("submit", (e) => {
       e.preventDefault();
-      var name = document.getElementById("name").value.trim();
-      var area = document.getElementById("area").value.trim();
-      var job = document.getElementById("job").value;
-      var note = document.getElementById("note").value.trim();
-      var text = "Hi Sekothobs, I would like a quote.%0AName: " + encodeURIComponent(name) +
-        "%0AArea: " + encodeURIComponent(area || "Polokwane") +
-        "%0AJob: " + encodeURIComponent(job) +
-        "%0ANotes: " + encodeURIComponent(note || "—");
-      window.open("https://wa.me/27823123461?text=" + text, "_blank");
+      const data = new FormData(e.target);
+      const text = [
+        "Hi Sekothobs, I would like a quote.",
+        "Name: " + data.get("name").trim(),
+        "Area: " + (data.get("area").trim() || "Not given"),
+        "Job: " + data.get("job"),
+        "Notes: " + (data.get("note").trim() || "None"),
+      ].join("\n");
+      window.open("https://wa.me/27823123461?text=" + encodeURIComponent(text), "_blank", "noopener");
     });
   </script>
 </body>

@@ -51,7 +51,7 @@
       --line: #d3dde3;
       --gutter: max(5vw, 18px);
     }
-    * { box-sizing: border-box; min-width: 0; }
+    *, ::before { box-sizing: border-box; min-width: 0; }
     html { scroll-behavior: smooth; scroll-padding-top: 88px; }
     body {
       margin: 0;
@@ -137,6 +137,10 @@
     .head { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px 64px; align-items: end; }
     .head p { color: var(--ink-soft); }
 
+    .total h2 span { display: block; font-size: clamp(50px, 9.6vw, 164px); font-weight: 750; font-stretch: 118%; line-height: 0.95; letter-spacing: -0.045em; color: var(--blue); margin: 0 0 0.14em -0.04em; white-space: nowrap; }
+    .total { grid-template-columns: 1fr; gap: 20px; }
+    .total p { max-width: 40em; }
+
     .filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 44px 0 20px; }
     .filter button {
       min-height: 44px;
@@ -171,36 +175,50 @@
     .val i { display: block; height: 10px; margin-top: 10px; background: var(--blue-pale); }
     .val i::before { content: ""; display: block; height: 100%; width: max(var(--w), 3px); background: var(--blue); }
     .job.live .val i::before { background: var(--amber); }
+    .grow .val i::before { transform: scaleX(0); transform-origin: 0 50%; }
+    .grow .seen .val i::before { transform: none; transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
 
     .services { background: var(--blue-pale); }
     .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 48px; margin-top: 56px; }
-    .trio > div { display: grid; grid-template-rows: subgrid; grid-row: span 3; }
+    .trio > div { display: grid; grid-template-rows: subgrid; grid-row: span 4; }
+    .trio svg { width: 100%; height: auto; display: block; border-radius: 10px; margin-bottom: 26px; }
     .trio h3 { font-size: 28px; font-weight: 700; font-stretch: 108%; letter-spacing: -0.02em; }
     .trio p { margin: 10px 0 22px; color: var(--ink-soft); }
     .trio li { padding: 13px 0; border-top: 1px solid #b4cddb; font-weight: 550; }
 
     .company .in { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px clamp(40px, 7vw, 112px); align-items: center; }
-    .shot { position: relative; aspect-ratio: 4 / 5; }
-    .shot img { width: 100%; height: 100%; object-fit: cover; object-position: 72% 50%; clip-path: url(#cut-shot); }
+    .shot { position: relative; aspect-ratio: 1; }
+    .shot img { width: 100%; height: 100%; object-fit: cover; object-position: 38% 50%; clip-path: url(#cut-shot); }
     .shot svg { position: absolute; inset: 0; width: 100%; height: 100%; }
     .company .lead { font-size: 20px; line-height: 1.5; margin: 28px 0 36px; }
     .aims { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
     .aims h3 { margin-bottom: 8px; }
     .aims p { color: var(--ink-soft); }
 
-    .reg { background: var(--blue-deep); color: #fff; }
-    .reg .head p { color: #b9d0dc; }
+    .reg { background: var(--amber); color: #1d1303; }
+    .reg .head p { color: inherit; }
     .grades { display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px; margin-top: 56px; }
-    .grades dt { font-size: clamp(36px, 4vw, 58px); font-weight: 750; font-stretch: 116%; letter-spacing: -0.03em; line-height: 1; color: var(--amber); }
-    .grades dd { margin-top: 14px; line-height: 1.4; color: #dbe8ef; }
+    .grades dt { font-size: clamp(36px, 4vw, 58px); font-weight: 750; font-stretch: 116%; letter-spacing: -0.03em; line-height: 1; }
+    .grades dd { margin-top: 14px; padding-top: 14px; border-top: 2px solid #1d1303; line-height: 1.4; }
 
     .contact .in { display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px clamp(40px, 7vw, 112px); align-items: start; }
-    .reach { margin: 32px 0 40px; display: grid; gap: 2px; }
-    .reach a { font-size: clamp(21px, 2vw, 27px); font-weight: 650; letter-spacing: -0.01em; text-decoration-color: var(--amber); text-decoration-thickness: 3px; text-underline-offset: 6px; justify-self: start; padding: 8px 0; overflow-wrap: anywhere; }
+    .reach { margin-top: 36px; display: grid; gap: 10px; }
+    .reach a { font-size: clamp(23px, 2.7vw, 40px); font-stretch: 108%; font-weight: 650; letter-spacing: -0.01em; text-decoration-color: var(--amber); text-decoration-thickness: 3px; text-underline-offset: 7px; justify-self: start; padding: 8px 0; overflow-wrap: anywhere; }
     .reach a:hover { color: var(--blue); }
-    .offices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; font-size: 16px; }
-    .offices h3 { font-size: 17px; margin-bottom: 4px; }
-    .offices address { color: var(--ink-soft); }
+    .where { background: var(--blue-deep); color: #fff; }
+    .where .in { display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px clamp(40px, 5vw, 88px); align-items: center; }
+    .key { display: flex; align-items: center; gap: 12px; margin: 40px 0 16px; font-size: 20px; }
+    .key::before { content: ""; width: 16px; height: 16px; border-radius: 50%; background: var(--amber); }
+    .key.site::before { background: none; border: 4px solid #fff; }
+    .offices > div { display: grid; grid-template-columns: 9.5em 1fr; gap: 4px 24px; padding: 12px 0; border-top: 1px solid #2a5a75; }
+    .offices h4 { margin: 0; font-size: 17px; font-weight: 650; line-height: 1.4; }
+    .offices address, .offices p { font-size: 16px; line-height: 1.45; color: #c6d9e3; }
+    .map { width: 100%; height: auto; display: block; overflow: visible; }
+    .prov path { fill: #0e4a6b; stroke: var(--blue-deep); stroke-width: 3; stroke-linejoin: round; }
+    .prov .on { fill: #1577a8; }
+    .pins .office { fill: var(--amber); }
+    .pins .site { fill: var(--blue-deep); stroke: #fff; stroke-width: 5; }
+    .pins text { fill: #fff; font-size: 27px; font-weight: 650; letter-spacing: -0.01em; }
     form { background: var(--blue); color: #fff; border-radius: 10px; padding: clamp(24px, 3vw, 44px); display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
     form > .wide { grid-column: 1 / -1; }
     label { display: block; font-weight: 600; margin-bottom: 7px; }
@@ -221,6 +239,8 @@
     @media (prefers-reduced-motion: no-preference) {
       .sweep { animation: sweep 1s cubic-bezier(0.3, 0.7, 0.2, 1); }
       @keyframes sweep { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
+      .load { animation: sway 5s ease-in-out infinite alternate; transform-origin: 322px 54px; }
+      @keyframes sway { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -261,7 +281,7 @@
       .links a { font-size: 24px; font-weight: 650; padding: 15px 0; border-bottom: 1px solid var(--line); }
       .grades { grid-template-columns: repeat(3, 1fr); }
       .trio { gap: 0 32px; }
-      .contact .in, .company .in { grid-template-columns: 1fr; }
+      .contact .in, .company .in, .where .in { grid-template-columns: 1fr; }
       .shot { aspect-ratio: 3 / 2; }
       .shot img { object-position: 50% 60%; }
     }
@@ -284,7 +304,8 @@
       .job { grid-template-columns: 1fr; gap: 14px; }
       .aims { grid-template-columns: 1fr; }
       .grades { grid-template-columns: 1fr 1fr; margin-top: 40px; }
-      .offices { grid-template-columns: 1fr; }
+      .offices > div { grid-template-columns: 1fr; }
+      .pins text { font-size: 36px; }
       form { grid-template-columns: 1fr; margin-inline: calc(var(--gutter) * -1 + 8px); }
       .dock {
         position: fixed;
@@ -316,8 +337,8 @@
       <nav class="links" id="links" aria-label="Main">
         <a href="#projects">Projects</a>
         <a href="#services">Services</a>
+        <a href="#locations">Locations</a>
         <a href="#company">Company</a>
-        <a href="#registration">Registration</a>
         <a href="#contact">Contact</a>
       </nav>
       <a class="btn" href="#contact">Request a quote</a>
@@ -336,7 +357,7 @@
         </div>
       </div>
       <div class="pic">
-        <img src="images/site.jpg" width="1920" height="1280" alt="Two-storey brick building under scaffolding" fetchpriority="high" />
+        <img src="images/site.jpg" srcset="images/site-1000.webp 1000w, images/site-1600.webp 1600w, images/site-2400.webp 2400w" sizes="(max-width: 760px) 150vw, 80vw" width="1920" height="1280" alt="Two-storey brick building under scaffolding" fetchpriority="high" />
         <svg class="sweep wide-art" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true">
           <path fill="#c3c9cd" d="M.4 0C.1 .26 -.02 .66 .13 1H.155C.02 .66 .13 .26 .4 0Z" />
           <path fill="#f0a02c" d="M.47 0C.14 .24 .02 .62 .17 1H.215C.09 .62 .21 .24 .47 0Z" />
@@ -359,8 +380,8 @@
 
     <section class="band" id="projects">
       <div class="in">
-        <div class="head">
-          <h2>R25.4 million in contracts, two running now.</h2>
+        <div class="head total">
+          <h2><span>R25.4 million</span> in contracts, two running now</h2>
           <p>Seven contracts for four public institutions, from thatched roofs in Mbombela to prefabricated ablution units. Bars compare contract value.</p>
         </div>
         <div class="filter" role="group" aria-label="Filter projects">
@@ -413,16 +434,70 @@
         <h2>What we take on</h2>
         <div class="trio">
           <div>
+            <svg viewBox="0 0 480 380" role="img" aria-label="Brick house with half its roof on and the trusses showing">
+              <defs><pattern id="brick" width="24" height="16" patternUnits="userSpaceOnUse"><path d="M0 .5H24M0 8.5H24M6 0V8M18 8V16" stroke="#b85c22" stroke-width="1.6" fill="none" /></pattern></defs>
+              <path fill="#1577a8" d="M0 0H480V380H0Z" />
+              <circle cx="392" cy="84" r="40" fill="#ffd58a" />
+              <path fill="#0f6592" d="M0 232C90 168 170 188 250 214S410 176 480 206V380H0Z" />
+              <path fill="#073853" d="M0 312C130 296 340 300 480 286V380H0Z" />
+              <path fill="#de8240" d="M78 198H402V318H78Z" /><path fill="url(#brick)" d="M78 198H402V318H78Z" />
+              <path fill="#8d4218" opacity=".45" d="M78 198H402V214H78Z" />
+              <path fill="#e9eef1" d="M58 200 112 112H246V200Z" /><path fill="#b9c4cb" d="M58 200 112 112H128L76 200Z" />
+              <path stroke="#c3cdd3" stroke-width="2.5" fill="none" d="M104 200 150 112M136 200 176 112M168 200 202 112M200 200 226 112M230 200 244 124" />
+              <path stroke="#f0a02c" stroke-width="8" fill="none" stroke-linejoin="round" d="M246 114H368L422 198H246M268 114V198M302 114V198M336 114V198M368 114V198" />
+              <path stroke="#c97f14" stroke-width="4" fill="none" d="M246 142H386M246 170H404" />
+              <path fill="#fff" d="M104 232H164V280H104ZM312 232H376V280H312Z" /><path fill="#0a4d74" d="M109 237H131V275H109ZM137 237H159V275H137ZM317 237H341V275H317ZM347 237H371V275H347Z" />
+              <path fill="#8fd0ec" d="M109 237H131L109 262ZM317 237H341L317 262Z" />
+              <path fill="#fff" d="M202 228H258V318H202Z" /><path fill="#073853" d="M208 234H252V318H208Z" /><circle cx="244" cy="278" r="3" fill="#f0a02c" />
+              <path fill="#c3c9cd" d="M190 314H270V326H190Z" />
+              <path fill="#de8240" d="M404 318H464V336H404ZM412 300H456V318H412ZM420 282H448V300H420Z" /><path stroke="#a24e1c" stroke-width="2" fill="none" d="M404 318H464M412 300H456M424 318V336M444 318V336M434 300V318M434 282V300" />
+              <path fill="#fff" d="M18 336H62V346H18ZM24 326H56V336H24Z" />
+            </svg>
             <h3>General building</h3>
             <p>Full project delivery, from new structures to changes on existing ones.</p>
             <ul><li>New houses</li><li>Commercial structures</li><li>Alterations</li><li>Extensions</li></ul>
           </div>
           <div>
+            <svg viewBox="0 0 480 380" role="img" aria-label="Thatched rondavel with a ladder against the roof, beside a light mast">
+              <path fill="#f0a02c" d="M0 0H480V380H0Z" />
+              <circle cx="330" cy="172" r="92" fill="#ffcf7d" />
+              <path fill="#d9801c" d="M0 256C80 210 150 244 220 232S380 196 480 238V380H0Z" />
+              <path fill="#073853" d="M0 316C140 298 330 304 480 292V380H0Z" />
+              <path fill="#fff3dd" d="M84 214H272V312C220 326 136 326 84 312Z" /><path fill="#dfc49a" d="M84 214H132V321C112 319 96 316 84 312Z" />
+              <path fill="#a4622a" d="M178 66C210 122 260 178 312 226C230 250 126 250 44 226C96 178 146 122 178 66Z" />
+              <path fill="#6f3d18" d="M178 66C166 130 140 196 122 241C94 238 68 233 44 226C96 178 146 122 178 66Z" />
+              <path fill="#dfa04a" d="M192 90C222 136 264 184 312 226C290 233 262 238 234 241C226 190 210 136 192 90Z" />
+              <path stroke="#573012" stroke-width="2.5" fill="none" opacity=".6" d="M146 118C168 126 190 126 210 118M118 154C156 168 202 168 240 154M84 192C142 210 216 210 272 192" />
+              <path fill="#573012" d="M166 82C172 66 184 66 190 82L198 98C184 104 172 104 158 98Z" />
+              <path fill="#073853" d="M158 250C158 232 200 232 200 250V320H158Z" /><path fill="#0a4d74" d="M218 252H250V282H218Z" />
+              <path stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" d="M318 322 238 134M342 318 262 130" /><path stroke="#fff" stroke-width="4" fill="none" d="M310 302 334 298M301 281 325 277M292 260 316 256M283 239 307 235M274 218 298 214M265 197 289 193M256 176 280 172M247 155 271 151" />
+              <path fill="#0a4d74" d="M409 60H419L424 316H404Z" /><path fill="#073853" d="M372 54H456V64H372Z" />
+              <path fill="#0a4d74" d="M368 28H392V54H368ZM402 28H426V54H402ZM436 28H460V54H436Z" /><path fill="#fff" d="M372 32H388V48H372ZM406 32H422V48H406ZM440 32H456V48H440Z" />
+              <path fill="#1577a8" d="M34 336C28 312 20 304 8 298C26 298 36 308 40 320C40 302 44 292 54 282C56 298 54 310 50 322C58 310 68 306 80 306C66 314 58 324 54 338Z" />
+              <path fill="#1577a8" d="M370 344C366 328 360 322 350 318C364 318 372 324 376 332C376 318 380 310 388 304C390 316 388 326 384 334C392 326 400 322 410 322C398 328 392 336 388 346Z" />
+            </svg>
             <h3>Maintenance and facilities</h3>
             <p>Repairs and ongoing facilities maintenance.</p>
             <ul><li>Building and plumbing</li><li>Ablution facilities</li><li>Thatching</li><li>Light masts</li></ul>
           </div>
           <div>
+            <svg viewBox="0 0 480 380" role="img" aria-label="Tower crane lifting a beam onto a concrete building frame">
+              <path fill="#a9cfe0" d="M0 0H480V380H0Z" />
+              <path fill="#d3e7f0" d="M0 150C70 118 130 146 200 132S380 96 480 134V380H0Z" />
+              <path fill="#7fb4cc" d="M0 250C100 214 190 246 270 230S410 210 480 234V380H0Z" />
+              <path fill="#073853" d="M0 322C150 306 330 312 480 300V380H0Z" />
+              <path fill="#5f7480" d="M214 196H424V322H214Z" />
+              <path fill="#fff" d="M204 186H440V200H204ZM204 230H440V244H204ZM204 274H440V288H204Z" /><path fill="#b7c3ca" d="M204 200H440V205H204ZM204 244H440V249H204ZM204 288H440V293H204Z" />
+              <path fill="#fff" d="M212 200H226V324H212ZM266 200H280V322H266ZM320 200H334V320H320ZM374 200H388V318H374ZM420 200H434V316H420Z" /><path fill="#b7c3ca" d="M212 200H217V324H212ZM266 200H271V322H266ZM320 200H325V320H320ZM374 200H379V318H374ZM420 200H425V316H420Z" />
+              <path stroke="#0a4d74" stroke-width="4" fill="none" d="M219 186V164M273 186V164M327 186V164M381 186V164M427 186V164M213 170H434" />
+              <path fill="#1577a8" d="M226 244H266V274H226ZM280 244H320V274H280ZM334 288H374V319H334Z" />
+              <path stroke="#f0a02c" stroke-width="7" fill="none" d="M104 324V74M134 324V74M104 74H134" /><path stroke="#f0a02c" stroke-width="4" fill="none" d="M104 324 134 296 104 268 134 240 104 212 134 184 104 156 134 128 104 100 134 74" />
+              <path fill="#f0a02c" d="M100 52H138V78H100Z" /><path fill="#073853" d="M118 57H134V72H118Z" />
+              <path stroke="#f0a02c" stroke-width="6" fill="none" stroke-linejoin="round" d="M20 52H436M119 52V16L150 36H420L436 52" /><path stroke="#f0a02c" stroke-width="3" fill="none" d="M150 36 166 52 182 36 198 52 214 36 230 52 246 36 262 52 278 36 294 52 310 36 326 52 342 36 358 52 374 36 390 52 406 36 420 50M119 16 24 50" />
+              <path fill="#0a4d74" d="M20 54H62V86H20Z" /><path fill="#073853" d="M92 318H146V332H92Z" />
+              <g class="load"><path stroke="#073853" stroke-width="3" fill="none" d="M322 54V108M322 108 284 130M322 108 360 130" /><path fill="#de8240" d="M272 130H372V143H272Z" /><path fill="#a24e1c" d="M272 139H372V143H272Z" /></g>
+              <path fill="#de8240" d="M26 322H78V336H26Z" /><path fill="#fff" d="M32 308H72V322H32Z" />
+            </svg>
             <h3>Project management</h3>
             <p>Low and upscale projects, and civil infrastructure work.</p>
             <ul><li>Coordinated trades</li><li>Programme control</li><li>Skills transfer</li><li>Civil construction</li></ul>
@@ -431,10 +506,51 @@
       </div>
     </section>
 
+    <section class="band where" id="locations">
+      <div class="in">
+        <div>
+          <h2>Three offices, from Limpopo to the Cape</h2>
+          <h3 class="key office">Offices</h3>
+          <div class="offices">
+            <div><h4>Polokwane</h4><address>Shop 3, Office 1, Palm Centre<br />60 Grobler Street</address></div>
+            <div><h4>Pretoria</h4><address>Building 2, Office 8, Silverwoods Office Park<br />Silverlakes Drive, Silverlakes, 0081</address></div>
+            <div><h4>Stellenbosch</h4><address>Office F2A, 1 Rand Road<br />Plankenburg, Stellenbosch, 7600</address></div>
+          </div>
+          <h3 class="key site">Project sites</h3>
+          <div class="offices">
+            <div><h4>Mbombela</h4><p>Lowveld National Botanical Garden, SANBI</p></div>
+            <div><h4>Ga-Rankuwa</h4><p>Sefako Makgatho Health Sciences University</p></div>
+            <div><h4>Florida, Johannesburg</h4><p>UNISA Florida Campus</p></div>
+          </div>
+        </div>
+        <svg class="map" viewBox="10 -4 1000 890" role="img" aria-label="Map of South Africa with offices in Polokwane, Pretoria and Stellenbosch, and project sites in Mbombela, Ga-Rankuwa and Florida">
+          <g class="prov">
+            <path d="M376 278L381 280L381 299L388 301L390 298L394 281L398 282L402 278L405 270L421 272L420 276L412 275L412 279L417 281L412 289L416 294L415 303L426 307L433 313L428 321L449 331L454 330L458 333L460 340L456 345L452 356L463 363L460 371L461 378L465 381L465 389L483 385L485 392L480 400L485 405L484 409L489 413L495 406L495 400L499 395L498 384L506 380L507 385L516 385L519 387L508 400L514 413L519 411L518 414L513 428L509 442L510 450L479 518L483 526L497 535L498 538L505 541L512 555L520 561L520 564L529 573L546 583L547 593L549 596L548 605L544 616L539 625L531 623L516 629L504 636L492 637L489 647L488 657L478 658L468 661L467 663L456 659L450 664L447 659L440 655L423 656L416 660L410 670L403 676L400 670L395 668L384 666L375 662L368 654L357 648L348 667L345 670L345 681L338 691L331 694L322 692L313 694L305 701L298 703L291 708L287 718L272 723L269 726L267 736L262 740L253 738L245 741L233 729L228 718L225 705L233 697L229 690L216 702L208 703L203 707L197 708L192 721L189 717L190 709L186 698L190 693L189 683L180 679L173 671L162 670L165 660L165 649L162 643L161 629L157 623L155 610L156 606L157 591L151 589L145 581L135 574L129 578L126 576L121 586L116 595L111 598L103 594L95 605L88 620L82 611L62 572L53 549L39 501L26 475L11 450L9 448L11 445L19 439L23 438L25 439L27 437L29 433L30 424L34 415L38 411L45 408L51 412L53 415L54 420L56 422L60 422L63 425L65 430L64 434L62 437L62 440L65 444L68 454L83 458L92 459L100 461L107 465L120 466L137 464L151 465L162 469L170 470L175 467L178 464L177 459L179 456L185 455L189 451L193 445L201 441L213 437L219 437L219 188L241 205L246 213L257 236L267 265L269 279L269 282L258 301L257 310L258 321L261 327L264 328L272 326L284 329L307 327L318 329L321 328L324 326L327 319L329 317L340 314L345 310L352 297L372 283Z" />
+            <path class="on" d="M437 812L434 812L420 817L415 818L394 817L383 813L372 813L364 816L354 817L327 838L313 838L301 840L295 840L283 837L279 838L273 839L266 843L252 844L246 847L221 866L211 864L199 864L184 854L178 854L180 851L180 846L175 841L170 841L167 836L158 836L151 837L150 826L149 820L146 818L143 818L137 818L133 819L131 820L129 824L129 836L126 833L122 826L121 818L122 809L129 805L127 794L117 774L110 769L106 759L101 755L99 748L94 742L92 733L95 728L99 725L103 730L109 728L116 721L121 712L121 696L120 686L114 660L111 654L98 636L88 620L95 605L103 594L111 598L116 595L121 586L126 576L129 578L135 574L145 581L151 589L157 591L156 606L155 610L157 623L161 629L162 643L165 649L165 660L162 670L173 671L180 679L189 683L190 693L186 698L190 709L189 717L192 721L197 708L203 707L208 703L216 702L229 690L233 697L225 705L228 718L233 729L245 741L253 738L262 740L267 736L269 726L272 723L287 718L291 708L298 703L305 701L313 694L322 692L331 694L338 691L345 681L345 670L348 667L357 648L368 654L375 662L384 666L395 668L400 670L403 676L410 670L416 660L423 656L440 655L447 659L450 664L456 659L467 663L466 668L469 674L466 678L464 686L460 689L452 693L444 691L439 694L435 699L418 701L413 706L413 712L415 723L421 729L418 732L410 732L399 738L394 746L394 752L384 767L384 772L401 771L414 772L425 774L432 779L436 789L425 793L421 798L431 799L440 804Z" />
+            <path d="M376 278L383 261L392 234L396 228L400 225L415 221L422 223L430 227L439 233L452 244L457 246L470 246L478 254L503 259L510 258L518 254L531 254L544 252L553 244L569 199L570 189L572 186L585 181L601 177L602 186L604 190L615 192L623 194L634 189L638 184L640 193L648 203L654 204L659 207L666 207L669 209L672 203L677 201L691 203L694 202L702 204L710 208L704 211L704 217L710 218L714 225L710 227L703 228L697 228L693 231L698 235L694 243L693 258L689 261L680 263L675 258L664 263L663 271L660 279L654 281L656 290L648 297L651 305L651 314L657 313L671 315L672 321L668 324L665 330L661 332L655 329L648 334L640 334L632 331L616 339L607 348L602 351L606 356L604 363L592 368L591 372L577 382L570 381L565 378L556 384L552 383L543 387L532 394L531 398L526 402L521 410L514 413L508 400L519 387L516 385L507 385L506 380L498 384L499 395L495 400L495 406L489 413L484 409L485 405L480 400L485 392L483 385L465 389L465 381L461 378L460 371L463 363L452 356L456 345L460 340L458 333L454 330L449 331L428 321L433 313L426 307L415 303L416 294L412 289L417 281L412 279L412 275L420 276L421 272L405 270L402 278L398 282L394 281L390 298L388 301L381 299L381 280Z" />
+            <path d="M747 459L739 453L734 446L725 448L710 454L701 459L694 466L681 470L668 490L664 495L658 505L654 509L640 516L640 519L645 531L651 543L658 553L658 559L660 563L655 575L645 576L638 578L632 586L624 585L619 588L609 586L604 580L596 581L590 577L581 577L561 588L556 586L554 583L546 583L529 573L520 564L520 561L512 555L505 541L498 538L497 535L483 526L479 518L510 450L509 442L513 428L518 414L519 411L521 410L526 402L531 398L532 394L543 387L552 383L556 384L565 378L570 381L577 382L591 372L592 368L604 363L606 356L602 351L607 348L616 339L632 331L640 334L648 334L655 329L661 332L665 330L668 324L672 321L675 323L689 320L695 316L699 326L719 334L722 337L735 339L735 336L745 341L753 338L759 341L763 349L767 348L782 356L785 362L793 373L802 369L799 374L802 380L797 384L799 394L793 410L796 415L791 423L785 425L780 431L770 436L767 443L754 445Z" />
+            <path class="on" d="M712 331L699 326L695 316L689 320L675 323L672 321L671 315L657 313L651 314L651 305L648 297L656 290L654 281L660 279L663 271L664 263L675 258L680 263L689 261L693 258L694 243L698 235L693 231L697 228L703 228L710 227L714 225L722 225L728 221L736 220L732 214L741 211L743 219L734 226L734 239L736 248L742 251L748 246L744 240L751 241L755 249L752 262L749 264L748 271L743 272L734 269L731 275L726 276L728 286L739 294L744 292L748 298L744 300L742 306L735 305L728 309L727 312L720 316L721 322L715 327Z" />
+            <path class="on" d="M924 133L934 167L934 246L930 256L931 268L927 270L900 254L895 254L887 260L880 270L877 278L863 299L862 302L863 323L863 324L868 325L871 333L879 346L891 355L884 361L874 363L869 360L865 361L855 357L850 360L842 360L841 357L832 359L823 364L811 363L802 369L793 373L785 362L782 356L767 348L763 349L759 341L753 338L745 341L735 336L735 339L722 337L719 334L712 331L715 327L721 322L720 316L727 312L728 309L735 305L742 306L744 300L748 298L744 292L739 294L728 286L726 276L731 275L734 269L743 272L748 271L749 264L752 262L755 249L751 241L744 240L748 246L742 251L736 248L734 239L734 226L743 219L741 211L720 218L718 216L724 211L734 207L733 203L740 199L750 200L754 208L759 213L758 221L762 225L766 224L769 231L772 229L777 231L787 231L796 228L802 230L809 226L816 226L816 213L818 208L823 212L826 205L826 193L836 195L841 193L845 200L855 191L858 183L856 177L859 175L861 167L874 175L888 173L890 170L885 161L887 157L879 157L878 148L882 142L887 138L890 142L900 139L902 137L917 139L921 133Z" />
+            <path class="on" d="M924 133L921 133L917 139L902 137L900 139L890 142L887 138L882 142L878 148L879 157L887 157L885 161L890 170L888 173L874 175L861 167L859 175L856 177L858 183L855 191L845 200L841 193L836 195L826 193L826 205L823 212L818 208L816 213L816 226L809 226L802 230L796 228L787 231L777 231L772 229L769 231L766 224L762 225L758 221L759 213L754 208L750 200L740 199L733 203L734 207L724 211L718 216L720 218L732 214L736 220L728 221L722 225L714 225L710 218L704 217L704 211L710 208L702 204L694 202L691 203L677 201L672 203L669 209L666 207L659 207L654 204L648 203L640 193L638 184L634 189L623 194L615 192L604 190L602 186L601 177L604 175L614 162L627 152L636 115L642 107L646 103L648 103L656 96L661 94L667 93L670 90L672 85L675 82L680 83L682 81L683 78L685 75L690 73L692 70L693 67L698 59L709 47L719 40L729 39L738 36L746 33L753 27L757 19L764 14L778 13L795 10L810 12L827 20L843 22L858 20L870 20L879 21L887 23L892 27L893 32L900 56L907 87L907 97L907 100L915 113L918 122L923 128Z" />
+            <path d="M891 355L903 359L932 359L931 350L934 326L936 326L941 328L946 327L956 329L987 328L985 344L977 369L974 380L966 420L957 440L952 448L936 463L928 468L921 470L895 500L885 514L876 535L868 547L855 571L833 608L827 615L823 605L819 600L814 598L803 590L792 588L784 584L775 586L769 584L766 579L768 571L774 567L774 563L766 561L762 554L763 547L757 540L762 536L764 522L771 516L773 513L777 504L779 492L774 480L767 477L753 466L747 459L754 445L767 443L770 436L780 431L785 425L791 423L796 415L793 410L799 394L797 384L802 380L799 374L802 369L811 363L823 364L832 359L841 357L842 360L850 360L855 357L865 361L869 360L874 363L884 361Z" />
+            <path d="M757 540L763 547L762 554L766 561L774 563L774 567L768 571L766 579L769 584L775 586L784 584L792 588L803 590L814 598L819 600L823 605L827 615L814 631L805 638L800 641L785 655L764 678L747 697L723 720L709 729L688 749L682 752L659 769L642 780L614 793L603 796L577 793L566 795L557 803L556 814L552 815L546 815L528 810L518 811L512 817L508 824L494 825L469 817L437 812L440 804L431 799L421 798L425 793L436 789L432 779L425 774L414 772L401 771L384 772L384 767L394 752L394 746L399 738L410 732L418 732L421 729L415 723L413 712L413 706L418 701L435 699L439 694L444 691L452 693L460 689L464 686L466 678L469 674L466 668L468 661L478 658L488 657L489 647L492 637L504 636L516 629L531 623L539 625L544 616L548 605L549 596L547 593L546 583L554 583L556 586L561 588L581 577L590 577L596 581L604 580L609 586L619 588L624 585L632 586L638 578L645 576L655 575L660 563L666 567L677 579L682 582L698 585L700 585L702 581L704 577L705 572L715 557L720 552L726 551L734 551L740 549L750 544Z" />
+          </g>
+          <g class="pins">
+            <g transform="translate(698 245)"><circle class="site" r="8" /><text x="-16" y="-4" text-anchor="end">Ga-Rankuwa</text></g>
+            <g transform="translate(692 282)"><circle class="site" r="8" /><text x="-16" y="24" text-anchor="end">Florida</text></g>
+            <g transform="translate(873 233)"><circle class="site" r="8" /><text x="118" y="-20" text-anchor="end">Mbombela</text></g>
+            <g transform="translate(783 129)"><circle class="office" r="12" /><text x="-20" y="10" text-anchor="end">Polokwane</text></g>
+            <g transform="translate(718 256)"><circle class="office" r="12" /><text x="18" y="30" text-anchor="start">Pretoria</text></g>
+            <g transform="translate(152 808)"><circle class="office" r="12" /><text x="22" y="-4" text-anchor="start">Stellenbosch</text></g>
+          </g>
+        </svg>
+      </div>
+    </section>
+
     <section class="band company" id="company">
       <div class="in">
         <div class="shot">
-          <img src="images/detail.jpg" width="900" height="604" alt="Timber window set in a plastered wall" loading="lazy" />
+          <img src="images/home.webp" width="900" height="604" alt="Single-storey brick house lit up at dusk" loading="lazy" />
           <svg viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"><path fill="#f0a02c" d="M0 .96C.36 1 .72 .92 1 .7V.735C.72 .96 .36 1.03 0 .985Z" /></svg>
         </div>
         <div>
@@ -474,11 +590,6 @@
             <a href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20to%20talk%20about%20a%20building%20job.">WhatsApp us</a>
             <a href="mailto:sejat@sekothobs.com">sejat@sekothobs.com</a>
           </div>
-          <div class="offices">
-            <div><h3>Polokwane</h3><address>Shop 3, Office 1<br />Palm Centre<br />60 Grobler Street</address></div>
-            <div><h3>Pretoria</h3><address>Building 2, Office 8<br />Silverwoods Office Park<br />Silverlakes Drive<br />Silverlakes, 0081</address></div>
-            <div><h3>Stellenbosch</h3><address>Office F2A<br />1 Rand Road<br />Plankenburg, 7600</address></div>
-          </div>
         </div>
         <form id="quoteForm">
           <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required /></div>
@@ -507,6 +618,7 @@
       <nav aria-label="Footer">
         <a href="#projects">Projects</a>
         <a href="#services">Services</a>
+        <a href="#locations">Locations</a>
         <a href="#company">Company</a>
         <a href="#registration">Registration</a>
         <a href="#contact">Contact</a>
@@ -544,6 +656,18 @@
         job.hidden = show !== "all" && !job.classList.contains(show);
       });
     }));
+
+    const jobs = document.getElementById("jobs");
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      jobs.classList.add("grow");
+      const watch = new IntersectionObserver((entries) => entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("seen");
+          watch.unobserve(entry.target);
+        }
+      }), { threshold: 0.4 });
+      jobs.querySelectorAll(".job").forEach((job) => watch.observe(job));
+    }
 
     document.getElementById("quoteForm").addEventListener("submit", (e) => {
       e.preventDefault();

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Sekothobs · Building contractors, Polokwane</title>
-  <meta name="description" content="Sekothobs is a wholly black female-owned construction, project management and civil contractor. Established 2015. CIDB graded. Current and completed projects with SANBI, SANAS, UNISA and Sefako Makgatho." />
+  <title>Sekothobs · Construction, plumbing, painting and procurement</title>
+  <meta name="description" content="Wholly black female-owned contractor for government, business and homeowners. Construction, plumbing, painting and procurement from Pretoria and Stellenbosch. CIDB graded." />
   <meta name="theme-color" content="#0a4d74" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon.ico" sizes="48x48" />
@@ -12,294 +12,55 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Sekothobs" />
   <meta property="og:url" content="https://sekothobs-sample.vercel.app/" />
-  <meta property="og:title" content="Sekothobs · Building contractors, Polokwane" />
-  <meta property="og:description" content="Wholly black female-owned construction, maintenance and project management. Established 2015. CIDB graded." />
+  <meta property="og:title" content="Sekothobs · Construction, plumbing, painting and procurement" />
+  <meta property="og:description" content="Wholly black female-owned contractor for government, business and homeowners. Construction, plumbing, painting and procurement from Pretoria and Stellenbosch. CIDB graded." />
   <meta property="og:image" content="https://sekothobs-sample.vercel.app/images/site.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "GeneralContractor",
-    "name": "Sekothobs",
-    "foundingDate": "2015",
-    "founder": { "@type": "Person", "name": "Sejabaledi Thobakgale" },
-    "telephone": "+27823123461",
-    "email": "sejat@sekothobs.com",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Shop 3, Office 1, Palm Centre, 60 Grobler Street",
-      "addressLocality": "Polokwane",
-      "addressRegion": "Limpopo",
-      "addressCountry": "ZA"
-    }
+    "@graph": [
+      {
+        "@type": "GeneralContractor",
+        "name": "Sekothobs",
+        "url": "https://sekothobs-sample.vercel.app/",
+        "image": "https://sekothobs-sample.vercel.app/images/logo.png",
+        "foundingDate": "2015",
+        "founder": { "@type": "Person", "name": "Sejabaledi Thobakgale" },
+        "telephone": "+27823123461",
+        "email": "sejat@sekothobs.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Building 2, Office 8, Silverwoods Office Park, Silverlakes Drive",
+          "addressLocality": "Pretoria",
+          "postalCode": "0081",
+          "addressRegion": "Gauteng",
+          "addressCountry": "ZA"
+        }
+      },
+      {
+        "@type": "GeneralContractor",
+        "name": "Sekothobs",
+        "url": "https://sekothobs-sample.vercel.app/",
+        "image": "https://sekothobs-sample.vercel.app/images/logo.png",
+        "telephone": "+27823123461",
+        "email": "sejat@sekothobs.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Office F2A, 1 Rand Road, Plankenburg",
+          "addressLocality": "Stellenbosch",
+          "postalCode": "7600",
+          "addressRegion": "Western Cape",
+          "addressCountry": "ZA"
+        }
+      }
+    ]
   }
   </script>
-  <style>
-    :root {
-      color-scheme: light;
-      --blue: #0a4d74;
-      --blue-deep: #073853;
-      --blue-pale: #dcebf3;
-      --amber: #f0a02c;
-      --amber-hot: #ffb648;
-      --silver: #c3c9cd;
-      --ink: #0d2432;
-      --ink-soft: #47606f;
-      --line: #d3dde3;
-      --gutter: max(5vw, 18px);
-    }
-    * { box-sizing: border-box; min-width: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
-    body {
-      margin: 0;
-      background: #fff;
-      color: var(--ink);
-      font: 17px/1.55 "Archivo", "Helvetica Neue", Arial, sans-serif;
-      overflow-x: clip;
-    }
-    img { max-width: 100%; display: block; }
-    a { color: inherit; }
-    h1, h2, h3, p, ul, dl, dd, address { margin: 0; padding: 0; }
-    ul { list-style: none; }
-    address { font-style: normal; }
-    h1, h2 { font-weight: 700; font-stretch: 112%; letter-spacing: -0.03em; text-wrap: balance; }
-    h1 { font-size: clamp(42px, 5.6vw, 92px); line-height: 0.98; }
-    h2 { font-size: clamp(32px, 4.4vw, 62px); line-height: 1.04; }
-    h3 { font-size: 22px; font-weight: 650; line-height: 1.25; letter-spacing: -0.01em; }
-    :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
-    .band { padding: clamp(72px, 9vw, 136px) var(--gutter); }
-    .in { max-width: 1728px; margin-inline: auto; }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 52px;
-      padding: 0 26px;
-      border: 0;
-      border-radius: 6px;
-      background: var(--amber);
-      color: #1d1303;
-      font: inherit;
-      font-weight: 650;
-      text-decoration: none;
-      white-space: nowrap;
-      cursor: pointer;
-      transition: background 0.15s;
-    }
-    .btn:hover { background: var(--amber-hot); }
-    .btn.line { background: transparent; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.55); }
-    .btn.line:hover { background: rgba(255, 255, 255, 0.12); }
-
-    header { position: sticky; top: 0; z-index: 20; background: #fff; }
-    .bar {
-      height: 80px;
-      padding-inline: var(--gutter);
-      display: flex;
-      align-items: center;
-      gap: 36px;
-    }
-    .brand { margin-right: auto; flex: none; }
-    .brand img { height: 60px; width: auto; }
-    .links { display: flex; gap: 32px; }
-    .links a { text-decoration: none; font-weight: 550; padding: 10px 0; box-shadow: inset 0 0 0 var(--amber); transition: box-shadow 0.15s; }
-    .links a:hover { box-shadow: inset 0 -3px 0 var(--amber); }
-    .bar .btn { min-height: 46px; padding-inline: 20px; }
-    .menu { display: none; }
-
-    .hero { position: relative; background: var(--blue); color: #fff; overflow: hidden; }
-    .hero-text {
-      position: relative;
-      z-index: 2;
-      width: min(56%, 860px);
-      min-height: min(760px, calc(100svh - 80px));
-      padding: 64px 0 72px var(--gutter);
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
-    }
-    .hero-text p { font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; margin: 28px 0 36px; color: #e4f0f6; width: min(37vw, 520px); }
-    .acts { display: flex; flex-wrap: wrap; gap: 12px; }
-    .pic { position: absolute; inset: 0 0 0 40%; }
-    .pic img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; clip-path: url(#cut-wide); }
-    .pic svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-    .tall { display: none; }
-
-    .clients { border-bottom: 1px solid var(--line); padding: 30px var(--gutter); }
-    .clients ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 32px; }
-    .clients b { display: block; font-size: 24px; font-weight: 750; font-stretch: 112%; letter-spacing: -0.02em; color: var(--blue); line-height: 1.2; }
-    .clients span { font-size: 15px; color: var(--ink-soft); line-height: 1.35; display: block; }
-
-    .head { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px 64px; align-items: end; }
-    .head p { color: var(--ink-soft); }
-
-    .filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 44px 0 20px; }
-    .filter button {
-      min-height: 44px;
-      padding: 0 18px;
-      border: 1.5px solid var(--line);
-      border-radius: 6px;
-      background: #fff;
-      color: var(--ink);
-      font: inherit;
-      font-size: 16px;
-      font-weight: 550;
-      cursor: pointer;
-    }
-    .filter button:hover { border-color: var(--blue); }
-    .filter button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
-
-    .job {
-      display: grid;
-      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1.15fr);
-      gap: 8px 48px;
-      padding: 26px 0;
-      border-top: 1px solid var(--line);
-    }
-    .job:last-child { border-bottom: 1px solid var(--line); }
-    .job[hidden] { display: none; }
-    .job p { color: var(--ink-soft); margin-top: 6px; max-width: 34em; }
-    .who b { display: block; font-weight: 650; }
-    .who span { color: var(--ink-soft); font-size: 16px; }
-    .job h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
-    .now { padding: 2px 9px; border-radius: 4px; background: var(--amber); color: #1d1303; font-size: 14px; font-weight: 650; letter-spacing: 0; }
-    .val b { display: block; font-size: 26px; font-weight: 700; font-stretch: 108%; letter-spacing: -0.02em; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
-    .val i { display: block; height: 10px; margin-top: 10px; background: var(--blue-pale); }
-    .val i::before { content: ""; display: block; height: 100%; width: max(var(--w), 3px); background: var(--blue); }
-    .job.live .val i::before { background: var(--amber); }
-
-    .services { background: var(--blue-pale); }
-    .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 48px; margin-top: 56px; }
-    .trio > div { display: grid; grid-template-rows: subgrid; grid-row: span 3; }
-    .trio h3 { font-size: 28px; font-weight: 700; font-stretch: 108%; letter-spacing: -0.02em; }
-    .trio p { margin: 10px 0 22px; color: var(--ink-soft); }
-    .trio li { padding: 13px 0; border-top: 1px solid #b4cddb; font-weight: 550; }
-
-    .company .in { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px clamp(40px, 7vw, 112px); align-items: center; }
-    .shot { position: relative; aspect-ratio: 4 / 5; }
-    .shot img { width: 100%; height: 100%; object-fit: cover; object-position: 72% 50%; clip-path: url(#cut-shot); }
-    .shot svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-    .company .lead { font-size: 20px; line-height: 1.5; margin: 28px 0 36px; }
-    .aims { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
-    .aims h3 { margin-bottom: 8px; }
-    .aims p { color: var(--ink-soft); }
-
-    .reg { background: var(--blue-deep); color: #fff; }
-    .reg .head p { color: #b9d0dc; }
-    .grades { display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px; margin-top: 56px; }
-    .grades dt { font-size: clamp(36px, 4vw, 58px); font-weight: 750; font-stretch: 116%; letter-spacing: -0.03em; line-height: 1; color: var(--amber); }
-    .grades dd { margin-top: 14px; line-height: 1.4; color: #dbe8ef; }
-
-    .contact .in { display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px clamp(40px, 7vw, 112px); align-items: start; }
-    .reach { margin: 32px 0 40px; display: grid; gap: 2px; }
-    .reach a { font-size: clamp(21px, 2vw, 27px); font-weight: 650; letter-spacing: -0.01em; text-decoration-color: var(--amber); text-decoration-thickness: 3px; text-underline-offset: 6px; justify-self: start; padding: 8px 0; overflow-wrap: anywhere; }
-    .reach a:hover { color: var(--blue); }
-    .offices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; font-size: 16px; }
-    .offices h3 { font-size: 17px; margin-bottom: 4px; }
-    .offices address { color: var(--ink-soft); }
-    form { background: var(--blue); color: #fff; border-radius: 10px; padding: clamp(24px, 3vw, 44px); display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-    form > .wide { grid-column: 1 / -1; }
-    label { display: block; font-weight: 600; margin-bottom: 7px; }
-    input, select, textarea { width: 100%; min-height: 52px; padding: 13px 14px; border: 0; border-radius: 6px; background: #fff; color: var(--ink); font: inherit; }
-    ::placeholder { color: #60757f; opacity: 1; }
-    textarea { min-height: 128px; resize: vertical; display: block; }
-    form .btn { width: 100%; min-height: 58px; }
-    form small { font-size: 15px; color: #d3e4ed; }
-
-    footer { background: var(--blue-deep); color: #c6d9e3; padding: 44px var(--gutter); font-size: 16px; }
-    footer .in { display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; align-items: baseline; }
-    footer b { color: #fff; font-size: 22px; font-weight: 700; font-stretch: 116%; }
-    footer nav { display: flex; flex-wrap: wrap; gap: 4px 26px; }
-    footer a { text-decoration: none; padding: 8px 0; }
-    footer a:hover { color: #fff; text-decoration: underline; }
-    .dock { display: none; }
-
-    @media (prefers-reduced-motion: no-preference) {
-      .sweep { animation: sweep 1s cubic-bezier(0.3, 0.7, 0.2, 1); }
-      @keyframes sweep { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      * { transition: none !important; }
-    }
-
-    @media (max-width: 1020px) {
-      .menu {
-        display: grid;
-        place-content: center;
-        gap: 6px;
-        width: 48px;
-        height: 48px;
-        margin-right: -10px;
-        border: 0;
-        background: none;
-        cursor: pointer;
-      }
-      .menu span { width: 26px; height: 3px; background: var(--ink); transition: transform 0.2s; }
-      .menu[aria-expanded="true"] span:first-child { transform: translateY(4.5px) rotate(45deg); }
-      .menu[aria-expanded="true"] span:last-child { transform: translateY(-4.5px) rotate(-45deg); }
-      .bar { gap: 14px; }
-      .acts { flex-direction: column; }
-      .links {
-        position: absolute;
-        inset: 100% 0 auto;
-        flex-direction: column;
-        gap: 0;
-        padding: 4px var(--gutter) 24px;
-        background: #fff;
-        box-shadow: 0 24px 40px rgba(7, 56, 83, 0.18);
-        visibility: hidden;
-        opacity: 0;
-        transform: translateY(-8px);
-        transition: opacity 0.18s, transform 0.18s, visibility 0.18s;
-      }
-      .links.open { visibility: visible; opacity: 1; transform: none; }
-      .links a { font-size: 24px; font-weight: 650; padding: 15px 0; border-bottom: 1px solid var(--line); }
-      .grades { grid-template-columns: repeat(3, 1fr); }
-      .trio { gap: 0 32px; }
-      .contact .in, .company .in { grid-template-columns: 1fr; }
-      .shot { aspect-ratio: 3 / 2; }
-      .shot img { object-position: 50% 60%; }
-    }
-    @media (max-width: 760px) {
-      body { padding-bottom: 68px; }
-      .bar { height: 70px; }
-      .brand img { height: 52px; }
-      .bar .btn { display: none; }
-      .hero-text { width: auto; min-height: 0; padding: 48px var(--gutter) 0; }
-      .hero-text p { margin: 22px 0 28px; width: auto; }
-      .acts { flex-direction: row; }
-      .pic { position: relative; inset: auto; height: 380px; margin-top: -36px; }
-      .pic img { clip-path: url(#cut-tall); object-position: 35% 50%; }
-      .wide-art { display: none; }
-      .tall { display: block; }
-      .clients ul { grid-template-columns: 1fr 1fr; }
-      .head, .trio { grid-template-columns: 1fr; }
-      .trio { margin-top: 40px; }
-      .trio > div + div { margin-top: 48px; }
-      .job { grid-template-columns: 1fr; gap: 14px; }
-      .aims { grid-template-columns: 1fr; }
-      .grades { grid-template-columns: 1fr 1fr; margin-top: 40px; }
-      .offices { grid-template-columns: 1fr; }
-      form { grid-template-columns: 1fr; margin-inline: calc(var(--gutter) * -1 + 8px); }
-      .dock {
-        position: fixed;
-        inset: auto 0 0;
-        z-index: 15;
-        display: grid;
-        grid-template-columns: 1fr 1.4fr;
-        background: #fff;
-        box-shadow: 0 -6px 24px rgba(7, 56, 83, 0.16);
-        padding: 8px 8px max(8px, env(safe-area-inset-bottom));
-        gap: 8px;
-      }
-      .dock .btn.line { color: var(--blue); box-shadow: inset 0 0 0 1.5px var(--blue); }
-    }
-  </style>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -309,15 +70,15 @@
       <clipPath id="cut-shot" clipPathUnits="objectBoundingBox"><path d="M0 0H1V.7C.72 .92 .36 1 0 .96Z" /></clipPath>
     </defs>
   </svg>
-
   <header>
     <div class="bar">
       <a class="brand" href="#top"><img src="images/logo.png" width="400" height="342" alt="Sekothobs home" /></a>
       <nav class="links" id="links" aria-label="Main">
-        <a href="#projects">Projects</a>
         <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="compliance.html">Compliance</a>
         <a href="#company">Company</a>
-        <a href="#registration">Registration</a>
         <a href="#contact">Contact</a>
       </nav>
       <a class="btn" href="#contact">Request a quote</a>
@@ -328,15 +89,15 @@
   <main id="top">
     <section class="hero">
       <div class="hero-text">
-        <h1>Construction with purpose.</h1>
-        <p>Building, maintenance and civil works for universities, public institutions and private clients. Wholly black female-owned, based in Polokwane since 2015.</p>
+        <h1><span>Built for</span> <span>business.</span> <span>Built for</span> <span>home.</span></h1>
+        <p>Construction, plumbing, painting and procurement for government, companies and homeowners. Wholly black female-owned since 2015.</p>
         <div class="acts">
           <a class="btn" href="#contact">Request a quote</a>
-          <a class="btn line" href="tel:+27823123461">Call 082 312 3461</a>
+          <a class="btn line" href="downloads/sekothobs-company-profile.pdf" download>Download company profile</a>
         </div>
       </div>
       <div class="pic">
-        <img src="images/site.jpg" width="1920" height="1280" alt="Two-storey brick building under scaffolding" fetchpriority="high" />
+        <img src="images/site.jpg" srcset="images/site-1000.webp 1000w, images/site-1600.webp 1600w, images/site-2400.webp 2400w" sizes="(max-width: 760px) 150vw, 80vw" width="1920" height="1280" alt="Two-storey brick building under scaffolding" fetchpriority="high" />
         <svg class="sweep wide-art" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true">
           <path fill="#c3c9cd" d="M.4 0C.1 .26 -.02 .66 .13 1H.155C.02 .66 .13 .26 .4 0Z" />
           <path fill="#f0a02c" d="M.47 0C.14 .24 .02 .62 .17 1H.215C.09 .62 .21 .24 .47 0Z" />
@@ -345,6 +106,59 @@
           <path fill="#c3c9cd" d="M0 .3C.4 .3 .76 .16 1 -.08C.76 .2 .4 .34 0 .33Z" />
           <path fill="#f0a02c" d="M0 .36C.36 .35 .74 .2 1 -.02V.01C.74 .28 .36 .43 0 .44Z" />
         </svg>
+      </div>
+    </section>
+
+    <section class="split" id="who" aria-label="Who we work for">
+      <div class="side">
+        <img src="images/art/crane.svg" width="480" height="380" alt="" />
+        <div>
+          <h2>For business and government</h2>
+          <p>Contracts for campuses, offices and public facilities, with the registrations your procurement team needs to see.</p>
+          <ul><li>Building works and alterations</li><li>Facilities and ablution maintenance</li><li>Procurement and supply</li></ul>
+          <div class="acts"><a class="btn" href="#contact" data-who="Business">Quote for my organisation</a><a class="btn edge" href="compliance.html">See compliance</a></div>
+        </div>
+      </div>
+      <div class="side home">
+        <img src="images/art/house.svg" width="480" height="380" alt="" />
+        <div>
+          <h2>For your home</h2>
+          <p>The same contractor for one house: a new build, an extra room, a leaking pipe or a fresh coat of paint.</p>
+          <ul><li>New houses</li><li>Alterations and extensions</li><li>Plumbing and painting</li></ul>
+          <div class="acts"><a class="btn dark" href="#contact" data-who="Home">Quote for my home</a><a class="btn edge" href="gallery.html">See our work</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band services" id="services">
+      <div class="in">
+        <h2>Four core services</h2>
+        <div class="quad">
+          <div>
+            <img src="images/art/build.svg" width="480" height="380" alt="" loading="lazy" />
+            <h3>Construction</h3>
+            <p>New structures, changes to existing ones, and civil works.</p>
+            <ul><li>New houses and commercial buildings</li><li>Alterations and extensions</li><li>Thatching and maintenance</li></ul>
+          </div>
+          <div>
+            <img src="images/art/plumbing.svg" width="480" height="380" alt="" loading="lazy" />
+            <h3>Plumbing</h3>
+            <p>Installations, repairs and drainage by a PIRB-registered company.</p>
+            <ul><li>Water supply and drainage</li><li>Ablution facilities</li><li>Repairs and maintenance</li></ul>
+          </div>
+          <div>
+            <img src="images/art/painting.svg" width="480" height="380" alt="" loading="lazy" />
+            <h3>Painting</h3>
+            <p>Interior and exterior painting for homes, offices and public buildings.</p>
+            <ul><li>Interior walls and ceilings</li><li>Exterior walls</li><li>Repainting and upkeep</li></ul>
+          </div>
+          <div>
+            <img src="images/art/supply.svg" width="480" height="380" alt="" loading="lazy" />
+            <h3>Procurement</h3>
+            <p>Sourcing and supply for government departments and companies.</p>
+            <ul><li>Building materials</li><li>Plumbing and maintenance supplies</li><li>Delivery to site</li></ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -359,8 +173,8 @@
 
     <section class="band" id="projects">
       <div class="in">
-        <div class="head">
-          <h2>R25.4 million in contracts, two running now.</h2>
+        <div class="head total">
+          <h2><span>R25.4 million</span> in contracts, two running now</h2>
           <p>Seven contracts for four public institutions, from thatched roofs in Mbombela to prefabricated ablution units. Bars compare contract value.</p>
         </div>
         <div class="filter" role="group" aria-label="Filter projects">
@@ -405,36 +219,53 @@
             <div class="val" style="--w:86.2%"><b>R6 086 950</b><i></i></div>
           </article>
         </div>
+        <p class="more"><a class="btn" href="gallery.html">See project pictures</a></p>
       </div>
     </section>
 
-    <section class="band services" id="services">
+    <section class="band where" id="locations">
       <div class="in">
-        <h2>What we take on</h2>
-        <div class="trio">
-          <div>
-            <h3>General building</h3>
-            <p>Full project delivery, from new structures to changes on existing ones.</p>
-            <ul><li>New houses</li><li>Commercial structures</li><li>Alterations</li><li>Extensions</li></ul>
+        <div>
+          <h2>Offices in Pretoria and Stellenbosch</h2>
+          <h3 class="key office">Offices</h3>
+          <div class="offices">
+            <div><h4>Pretoria</h4><address>Building 2, Office 8, Silverwoods Office Park<br />Silverlakes Drive, Silverlakes, 0081</address></div>
+            <div><h4>Stellenbosch</h4><address>Office F2A, 1 Rand Road<br />Plankenburg, Stellenbosch, 7600</address></div>
           </div>
-          <div>
-            <h3>Maintenance and facilities</h3>
-            <p>Repairs and ongoing facilities maintenance.</p>
-            <ul><li>Building and plumbing</li><li>Ablution facilities</li><li>Thatching</li><li>Light masts</li></ul>
-          </div>
-          <div>
-            <h3>Project management</h3>
-            <p>Low and upscale projects, and civil infrastructure work.</p>
-            <ul><li>Coordinated trades</li><li>Programme control</li><li>Skills transfer</li><li>Civil construction</li></ul>
+          <h3 class="key site">Project sites</h3>
+          <div class="offices">
+            <div><h4>Mbombela</h4><p>Lowveld National Botanical Garden, SANBI</p></div>
+            <div><h4>Ga-Rankuwa</h4><p>Sefako Makgatho Health Sciences University</p></div>
+            <div><h4>Florida, Johannesburg</h4><p>UNISA Florida Campus</p></div>
           </div>
         </div>
+        <svg class="map" viewBox="10 -4 1000 890" role="img" aria-label="Map of South Africa with offices in Pretoria and Stellenbosch, and project sites in Mbombela, Ga-Rankuwa and Florida">
+          <g class="prov">
+            <path d="M376 278L381 280L381 299L388 301L390 298L394 281L398 282L402 278L405 270L421 272L420 276L412 275L412 279L417 281L412 289L416 294L415 303L426 307L433 313L428 321L449 331L454 330L458 333L460 340L456 345L452 356L463 363L460 371L461 378L465 381L465 389L483 385L485 392L480 400L485 405L484 409L489 413L495 406L495 400L499 395L498 384L506 380L507 385L516 385L519 387L508 400L514 413L519 411L518 414L513 428L509 442L510 450L479 518L483 526L497 535L498 538L505 541L512 555L520 561L520 564L529 573L546 583L547 593L549 596L548 605L544 616L539 625L531 623L516 629L504 636L492 637L489 647L488 657L478 658L468 661L467 663L456 659L450 664L447 659L440 655L423 656L416 660L410 670L403 676L400 670L395 668L384 666L375 662L368 654L357 648L348 667L345 670L345 681L338 691L331 694L322 692L313 694L305 701L298 703L291 708L287 718L272 723L269 726L267 736L262 740L253 738L245 741L233 729L228 718L225 705L233 697L229 690L216 702L208 703L203 707L197 708L192 721L189 717L190 709L186 698L190 693L189 683L180 679L173 671L162 670L165 660L165 649L162 643L161 629L157 623L155 610L156 606L157 591L151 589L145 581L135 574L129 578L126 576L121 586L116 595L111 598L103 594L95 605L88 620L82 611L62 572L53 549L39 501L26 475L11 450L9 448L11 445L19 439L23 438L25 439L27 437L29 433L30 424L34 415L38 411L45 408L51 412L53 415L54 420L56 422L60 422L63 425L65 430L64 434L62 437L62 440L65 444L68 454L83 458L92 459L100 461L107 465L120 466L137 464L151 465L162 469L170 470L175 467L178 464L177 459L179 456L185 455L189 451L193 445L201 441L213 437L219 437L219 188L241 205L246 213L257 236L267 265L269 279L269 282L258 301L257 310L258 321L261 327L264 328L272 326L284 329L307 327L318 329L321 328L324 326L327 319L329 317L340 314L345 310L352 297L372 283Z" />
+            <path class="on" d="M437 812L434 812L420 817L415 818L394 817L383 813L372 813L364 816L354 817L327 838L313 838L301 840L295 840L283 837L279 838L273 839L266 843L252 844L246 847L221 866L211 864L199 864L184 854L178 854L180 851L180 846L175 841L170 841L167 836L158 836L151 837L150 826L149 820L146 818L143 818L137 818L133 819L131 820L129 824L129 836L126 833L122 826L121 818L122 809L129 805L127 794L117 774L110 769L106 759L101 755L99 748L94 742L92 733L95 728L99 725L103 730L109 728L116 721L121 712L121 696L120 686L114 660L111 654L98 636L88 620L95 605L103 594L111 598L116 595L121 586L126 576L129 578L135 574L145 581L151 589L157 591L156 606L155 610L157 623L161 629L162 643L165 649L165 660L162 670L173 671L180 679L189 683L190 693L186 698L190 709L189 717L192 721L197 708L203 707L208 703L216 702L229 690L233 697L225 705L228 718L233 729L245 741L253 738L262 740L267 736L269 726L272 723L287 718L291 708L298 703L305 701L313 694L322 692L331 694L338 691L345 681L345 670L348 667L357 648L368 654L375 662L384 666L395 668L400 670L403 676L410 670L416 660L423 656L440 655L447 659L450 664L456 659L467 663L466 668L469 674L466 678L464 686L460 689L452 693L444 691L439 694L435 699L418 701L413 706L413 712L415 723L421 729L418 732L410 732L399 738L394 746L394 752L384 767L384 772L401 771L414 772L425 774L432 779L436 789L425 793L421 798L431 799L440 804Z" />
+            <path d="M376 278L383 261L392 234L396 228L400 225L415 221L422 223L430 227L439 233L452 244L457 246L470 246L478 254L503 259L510 258L518 254L531 254L544 252L553 244L569 199L570 189L572 186L585 181L601 177L602 186L604 190L615 192L623 194L634 189L638 184L640 193L648 203L654 204L659 207L666 207L669 209L672 203L677 201L691 203L694 202L702 204L710 208L704 211L704 217L710 218L714 225L710 227L703 228L697 228L693 231L698 235L694 243L693 258L689 261L680 263L675 258L664 263L663 271L660 279L654 281L656 290L648 297L651 305L651 314L657 313L671 315L672 321L668 324L665 330L661 332L655 329L648 334L640 334L632 331L616 339L607 348L602 351L606 356L604 363L592 368L591 372L577 382L570 381L565 378L556 384L552 383L543 387L532 394L531 398L526 402L521 410L514 413L508 400L519 387L516 385L507 385L506 380L498 384L499 395L495 400L495 406L489 413L484 409L485 405L480 400L485 392L483 385L465 389L465 381L461 378L460 371L463 363L452 356L456 345L460 340L458 333L454 330L449 331L428 321L433 313L426 307L415 303L416 294L412 289L417 281L412 279L412 275L420 276L421 272L405 270L402 278L398 282L394 281L390 298L388 301L381 299L381 280Z" />
+            <path d="M747 459L739 453L734 446L725 448L710 454L701 459L694 466L681 470L668 490L664 495L658 505L654 509L640 516L640 519L645 531L651 543L658 553L658 559L660 563L655 575L645 576L638 578L632 586L624 585L619 588L609 586L604 580L596 581L590 577L581 577L561 588L556 586L554 583L546 583L529 573L520 564L520 561L512 555L505 541L498 538L497 535L483 526L479 518L510 450L509 442L513 428L518 414L519 411L521 410L526 402L531 398L532 394L543 387L552 383L556 384L565 378L570 381L577 382L591 372L592 368L604 363L606 356L602 351L607 348L616 339L632 331L640 334L648 334L655 329L661 332L665 330L668 324L672 321L675 323L689 320L695 316L699 326L719 334L722 337L735 339L735 336L745 341L753 338L759 341L763 349L767 348L782 356L785 362L793 373L802 369L799 374L802 380L797 384L799 394L793 410L796 415L791 423L785 425L780 431L770 436L767 443L754 445Z" />
+            <path class="on" d="M712 331L699 326L695 316L689 320L675 323L672 321L671 315L657 313L651 314L651 305L648 297L656 290L654 281L660 279L663 271L664 263L675 258L680 263L689 261L693 258L694 243L698 235L693 231L697 228L703 228L710 227L714 225L722 225L728 221L736 220L732 214L741 211L743 219L734 226L734 239L736 248L742 251L748 246L744 240L751 241L755 249L752 262L749 264L748 271L743 272L734 269L731 275L726 276L728 286L739 294L744 292L748 298L744 300L742 306L735 305L728 309L727 312L720 316L721 322L715 327Z" />
+            <path class="on" d="M924 133L934 167L934 246L930 256L931 268L927 270L900 254L895 254L887 260L880 270L877 278L863 299L862 302L863 323L863 324L868 325L871 333L879 346L891 355L884 361L874 363L869 360L865 361L855 357L850 360L842 360L841 357L832 359L823 364L811 363L802 369L793 373L785 362L782 356L767 348L763 349L759 341L753 338L745 341L735 336L735 339L722 337L719 334L712 331L715 327L721 322L720 316L727 312L728 309L735 305L742 306L744 300L748 298L744 292L739 294L728 286L726 276L731 275L734 269L743 272L748 271L749 264L752 262L755 249L751 241L744 240L748 246L742 251L736 248L734 239L734 226L743 219L741 211L720 218L718 216L724 211L734 207L733 203L740 199L750 200L754 208L759 213L758 221L762 225L766 224L769 231L772 229L777 231L787 231L796 228L802 230L809 226L816 226L816 213L818 208L823 212L826 205L826 193L836 195L841 193L845 200L855 191L858 183L856 177L859 175L861 167L874 175L888 173L890 170L885 161L887 157L879 157L878 148L882 142L887 138L890 142L900 139L902 137L917 139L921 133Z" />
+            <path d="M924 133L921 133L917 139L902 137L900 139L890 142L887 138L882 142L878 148L879 157L887 157L885 161L890 170L888 173L874 175L861 167L859 175L856 177L858 183L855 191L845 200L841 193L836 195L826 193L826 205L823 212L818 208L816 213L816 226L809 226L802 230L796 228L787 231L777 231L772 229L769 231L766 224L762 225L758 221L759 213L754 208L750 200L740 199L733 203L734 207L724 211L718 216L720 218L732 214L736 220L728 221L722 225L714 225L710 218L704 217L704 211L710 208L702 204L694 202L691 203L677 201L672 203L669 209L666 207L659 207L654 204L648 203L640 193L638 184L634 189L623 194L615 192L604 190L602 186L601 177L604 175L614 162L627 152L636 115L642 107L646 103L648 103L656 96L661 94L667 93L670 90L672 85L675 82L680 83L682 81L683 78L685 75L690 73L692 70L693 67L698 59L709 47L719 40L729 39L738 36L746 33L753 27L757 19L764 14L778 13L795 10L810 12L827 20L843 22L858 20L870 20L879 21L887 23L892 27L893 32L900 56L907 87L907 97L907 100L915 113L918 122L923 128Z" />
+            <path d="M891 355L903 359L932 359L931 350L934 326L936 326L941 328L946 327L956 329L987 328L985 344L977 369L974 380L966 420L957 440L952 448L936 463L928 468L921 470L895 500L885 514L876 535L868 547L855 571L833 608L827 615L823 605L819 600L814 598L803 590L792 588L784 584L775 586L769 584L766 579L768 571L774 567L774 563L766 561L762 554L763 547L757 540L762 536L764 522L771 516L773 513L777 504L779 492L774 480L767 477L753 466L747 459L754 445L767 443L770 436L780 431L785 425L791 423L796 415L793 410L799 394L797 384L802 380L799 374L802 369L811 363L823 364L832 359L841 357L842 360L850 360L855 357L865 361L869 360L874 363L884 361Z" />
+            <path d="M757 540L763 547L762 554L766 561L774 563L774 567L768 571L766 579L769 584L775 586L784 584L792 588L803 590L814 598L819 600L823 605L827 615L814 631L805 638L800 641L785 655L764 678L747 697L723 720L709 729L688 749L682 752L659 769L642 780L614 793L603 796L577 793L566 795L557 803L556 814L552 815L546 815L528 810L518 811L512 817L508 824L494 825L469 817L437 812L440 804L431 799L421 798L425 793L436 789L432 779L425 774L414 772L401 771L384 772L384 767L394 752L394 746L399 738L410 732L418 732L421 729L415 723L413 712L413 706L418 701L435 699L439 694L444 691L452 693L460 689L464 686L466 678L469 674L466 668L468 661L478 658L488 657L489 647L492 637L504 636L516 629L531 623L539 625L544 616L548 605L549 596L547 593L546 583L554 583L556 586L561 588L581 577L590 577L596 581L604 580L609 586L619 588L624 585L632 586L638 578L645 576L655 575L660 563L666 567L677 579L682 582L698 585L700 585L702 581L704 577L705 572L715 557L720 552L726 551L734 551L740 549L750 544Z" />
+          </g>
+          <g class="pins">
+            <g transform="translate(698 245)"><circle class="site" r="8" /><text x="-16" y="-4" text-anchor="end">Ga-Rankuwa</text></g>
+            <g transform="translate(692 282)"><circle class="site" r="8" /><text x="-16" y="24" text-anchor="end">Florida</text></g>
+            <g transform="translate(873 233)"><circle class="site" r="8" /><text x="118" y="-20" text-anchor="end">Mbombela</text></g>
+            <g transform="translate(718 256)"><circle class="office" r="12" /><text x="18" y="30" text-anchor="start">Pretoria</text></g>
+            <g transform="translate(152 808)"><circle class="office" r="12" /><text x="22" y="-4" text-anchor="start">Stellenbosch</text></g>
+          </g>
+        </svg>
       </div>
     </section>
 
     <section class="band company" id="company">
       <div class="in">
         <div class="shot">
-          <img src="images/detail.jpg" width="900" height="604" alt="Timber window set in a plastered wall" loading="lazy" />
+          <img src="images/home.webp" width="900" height="604" alt="Single-storey brick house lit up at dusk" loading="lazy" />
           <svg viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"><path fill="#f0a02c" d="M0 .96C.36 1 .72 .92 1 .7V.735C.72 .96 .36 1.03 0 .985Z" /></svg>
         </div>
         <div>
@@ -452,7 +283,7 @@
       <div class="in">
         <div class="head">
           <h2>Registered and graded</h2>
-          <p>Construction Industry Development Board gradings, and Plumbing Industry Registration Board company ID 39365, registration 11328/25.</p>
+          <p>Graded by the Construction Industry Development Board and registered with the Plumbing Industry Registration Board.</p>
         </div>
         <dl class="grades">
           <div><dt>3GB</dt><dd>CIDB grade 3, general building</dd></div>
@@ -461,6 +292,7 @@
           <div><dt>1SQ</dt><dd>CIDB grade 1, steel security fencing and precast concrete</dd></div>
           <div><dt>PIRB</dt><dd>Registered plumbing company</dd></div>
         </dl>
+        <div class="acts"><a class="btn dark" href="compliance.html">Compliance details</a></div>
       </div>
     </section>
 
@@ -471,25 +303,28 @@
           <div class="reach">
             <a href="tel:+27823123461">082 312 3461</a>
             <a href="tel:+27872652919">087 265 2919</a>
-            <a href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20to%20talk%20about%20a%20building%20job.">WhatsApp us</a>
+            <a href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20to%20talk%20about%20a%20job.">WhatsApp us</a>
             <a href="mailto:sejat@sekothobs.com">sejat@sekothobs.com</a>
-          </div>
-          <div class="offices">
-            <div><h3>Polokwane</h3><address>Shop 3, Office 1<br />Palm Centre<br />60 Grobler Street</address></div>
-            <div><h3>Pretoria</h3><address>Building 2, Office 8<br />Silverwoods Office Park<br />Silverlakes Drive<br />Silverlakes, 0081</address></div>
-            <div><h3>Stellenbosch</h3><address>Office F2A<br />1 Rand Road<br />Plankenburg, 7600</address></div>
           </div>
         </div>
         <form id="quoteForm">
           <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required /></div>
-          <div><label for="area">Area</label><input id="area" name="area" placeholder="Polokwane, Mbombela…" /></div>
-          <div class="wide">
-            <label for="job">Type of job</label>
+          <div><label for="area">Area</label><input id="area" name="area" placeholder="Pretoria, Stellenbosch…" /></div>
+          <div>
+            <label for="for">This is for</label>
+            <select id="for" name="who">
+              <option value="Home">My home</option>
+              <option value="Business">A business</option>
+              <option value="Government">Government or a public institution</option>
+            </select>
+          </div>
+          <div>
+            <label for="job">Service</label>
             <select id="job" name="job">
-              <option>New building</option>
-              <option>Alteration or extension</option>
-              <option>Maintenance</option>
-              <option>Project management</option>
+              <option>Construction</option>
+              <option>Plumbing</option>
+              <option>Painting</option>
+              <option>Procurement</option>
               <option>Not sure yet</option>
             </select>
           </div>
@@ -505,11 +340,13 @@
     <div class="in">
       <b>Sekothobs</b>
       <nav aria-label="Footer">
-        <a href="#projects">Projects</a>
         <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="compliance.html">Compliance</a>
         <a href="#company">Company</a>
-        <a href="#registration">Registration</a>
         <a href="#contact">Contact</a>
+        <a href="downloads/sekothobs-company-profile.pdf" download>Company profile</a>
       </nav>
       <span>Black women-owned. Established 2015.</span>
     </div>
@@ -517,46 +354,9 @@
 
   <div class="dock">
     <a class="btn line" href="tel:+27823123461">Call</a>
-    <a class="btn" href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20to%20talk%20about%20a%20building%20job.">WhatsApp</a>
+    <a class="btn" href="https://wa.me/27823123461?text=Hi%20Sekothobs%2C%20I%20would%20like%20to%20talk%20about%20a%20job.">WhatsApp</a>
   </div>
 
-  <script>
-    const menu = document.getElementById("menu");
-    const links = document.getElementById("links");
-    const setMenu = (open) => {
-      links.classList.toggle("open", open);
-      menu.setAttribute("aria-expanded", open);
-    };
-    menu.addEventListener("click", () => setMenu(!links.classList.contains("open")));
-    links.addEventListener("click", () => setMenu(false));
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && links.classList.contains("open")) {
-        setMenu(false);
-        menu.focus();
-      }
-    });
-
-    const filters = document.querySelectorAll("[data-show]");
-    filters.forEach((button) => button.addEventListener("click", () => {
-      const show = button.dataset.show;
-      filters.forEach((b) => b.setAttribute("aria-pressed", b === button));
-      document.querySelectorAll(".job").forEach((job) => {
-        job.hidden = show !== "all" && !job.classList.contains(show);
-      });
-    }));
-
-    document.getElementById("quoteForm").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const data = new FormData(e.target);
-      const text = [
-        "Hi Sekothobs, I would like a quote.",
-        "Name: " + data.get("name").trim(),
-        "Area: " + (data.get("area").trim() || "Not given"),
-        "Job: " + data.get("job"),
-        "Notes: " + (data.get("note").trim() || "None"),
-      ].join("\n");
-      window.open("https://wa.me/27823123461?text=" + encodeURIComponent(text), "_blank", "noopener");
-    });
-  </script>
+  <script src="site.js"></script>
 </body>
 </html>

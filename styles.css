@@ -70,7 +70,7 @@ header { position: sticky; top: 0; z-index: 20; background: #fff; }
 .links a { text-decoration: none; font-weight: 550; padding: 10px 0; box-shadow: inset 0 0 0 var(--amber); transition: box-shadow 0.15s; }
 .links a:hover, .links [aria-current] { box-shadow: inset 0 -3px 0 var(--amber); }
 .bar .btn { min-height: 46px; padding-inline: 20px; }
-.menu { display: none; }
+.menu, .quick { display: none; }
 
 .hero { position: relative; background: var(--blue); color: #fff; overflow: hidden; }
 .hero-text {
@@ -300,7 +300,11 @@ footer a:hover { color: #fff; text-decoration: underline; }
 @media (max-width: 760px) {
   .bar { height: 70px; }
   .brand img { height: 52px; }
+  .bar { gap: 10px; }
   .bar .btn { display: none; }
+  .quick { display: flex; gap: 8px; }
+  .quick a { display: flex; align-items: center; height: 44px; padding: 0 15px; border-radius: 6px; background: var(--blue-pale); color: var(--blue-deep); font-size: 16px; font-weight: 650; text-decoration: none; }
+  .quick a:last-child { background: var(--amber); color: #1d1303; }
   .band { padding-block: 56px; }
   .hero { display: flex; flex-direction: column; }
   .hero-text { width: auto; min-height: 0; padding: 10px var(--gutter) 36px; align-items: stretch; }
@@ -374,6 +378,8 @@ footer a:hover { color: #fff; text-decoration: underline; }
   form { grid-template-columns: 1fr; margin-inline: calc(var(--gutter) * -1 + 8px); }
 }
 @media (max-width: 380px) {
+  .quick { gap: 6px; }
+  .quick a { padding: 0 11px; font-size: 15px; }
   .clients ul { column-gap: 16px; }
   .clients b { font-size: 21px; }
   .pins text { font-size: 47px; }

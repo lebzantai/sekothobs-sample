@@ -304,18 +304,46 @@ footer a:hover { color: #fff; text-decoration: underline; }
   .bar { height: 70px; }
   .brand img { height: 52px; }
   .bar .btn { display: none; }
-  .hero-text { width: auto; min-height: 0; padding: 48px var(--gutter) 0; }
-  .hero-text p { margin: 22px 0 28px; width: auto; }
-  .hero .acts { max-width: none; }
+  .band { padding-block: 56px; }
+  .hero { display: flex; flex-direction: column; }
+  .hero-text { width: auto; min-height: 0; padding: 10px var(--gutter) 36px; align-items: stretch; }
+  .hero h1 { font-size: clamp(29px, 9.6vw, 66px); line-height: 1.02; }
+  .hero h1 span { display: inline; }
+  .hero h1 span:nth-child(2)::after { content: "\A"; white-space: pre; }
+  .hero-text p { font-size: 17px; margin: 14px 0 22px; width: auto; }
+  .hero .acts { max-width: none; display: grid; gap: 10px; }
   .acts { flex-direction: row; }
-  .pic { position: relative; inset: auto; height: 380px; margin-top: -36px; }
-  .pic img { clip-path: url(#cut-tall); object-position: 35% 50%; }
+  .pic { order: -1; position: relative; inset: auto; height: 300px; height: clamp(230px, 39svh, 460px); }
+  .pic img { clip-path: url(#cut-tall); object-position: 32% 50%; }
+  .pic .tall { overflow: visible; }
   .wide-art { display: none; }
   .tall { display: block; }
   .clients ul { grid-template-columns: 1fr 1fr; }
-  .head, .quad, .split { grid-template-columns: 1fr; }
-  .quad { margin-top: 40px; }
-  .quad > div + div { margin-top: 48px; }
+  .head, .split { grid-template-columns: 1fr; }
+  .quad {
+    display: flex;
+    gap: 14px;
+    margin: 28px calc(var(--gutter) * -1) 0;
+    padding: 0 var(--gutter) 4px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    scrollbar-width: none;
+  }
+  .quad::-webkit-scrollbar { display: none; }
+  .quad > div, .quad > div:nth-child(n + 3) { display: block; flex: 0 0 min(80%, 340px); margin: 0; scroll-snap-align: start; background: #fff; border-radius: 12px; overflow: hidden; }
+  .quad img { height: 168px; object-fit: cover; object-position: 50% 60%; border-radius: 0; margin: 0; }
+  .quad h3 { font-size: 25px; margin: 18px 18px 0; }
+  .quad p { margin: 6px 18px 12px; min-height: 4.65em; }
+  .quad ul { margin: 0 18px 10px; }
+  .quad li { padding: 10px 0; font-size: 16px; border-color: var(--line); }
+  .side > img { height: 210px; }
+  .side > div { padding-block: 30px 38px; }
+  .side p { margin: 12px 0 18px; font-size: 17px; }
+  .side ul { margin-bottom: 24px; }
+  .side li { padding: 10px 0; }
+  .side .acts { gap: 10px; }
+  .side .btn { flex: 1 1 auto; padding: 0 15px; font-size: 16px; }
   .side.home > div { padding-left: var(--gutter); }
   .page-head {
     padding: 56px var(--gutter) 116px;
@@ -328,9 +356,22 @@ footer a:hover { color: #fff; text-decoration: underline; }
   .ask .acts { justify-content: flex-start; }
   .album { gap: 32px 16px; }
   .album figure, .album figure.big { grid-column: 1 / -1; }
-  .job { grid-template-columns: 1fr; gap: 14px; }
+  .job { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 16px; padding: 18px 0; align-items: end; }
+  .job > div:first-child { grid-column: 1 / -1; }
+  .job h3 { font-size: 19px; }
+  .job p { display: none; }
+  .who span { display: block; font-size: 15px; line-height: 1.35; }
+  .job .val { display: contents; }
+  .val b { font-size: 21px; }
+  .val i { grid-column: 1 / -1; height: 8px; margin-top: 2px; }
+  .filter { margin: 24px 0 16px; }
   .aims { grid-template-columns: 1fr; }
-  .grades { grid-template-columns: 1fr 1fr; margin-top: 40px; }
+  .grades { grid-template-columns: 1fr 1fr; gap: 26px 24px; margin-top: 32px; }
+  .grades:not(.four) > div:last-child { grid-column: 1 / -1; }
+  .reg .acts { margin-top: 32px; }
+  .key { margin: 28px 0 12px; }
+  .contact .in, .company .in, .where .in { gap: 32px; }
+  .reach { margin-top: 22px; gap: 4px; }
   .offices > div { grid-template-columns: 1fr; }
   .pins text { font-size: 38px; }
   form { grid-template-columns: 1fr; margin-inline: calc(var(--gutter) * -1 + 8px); }
@@ -348,7 +389,6 @@ footer a:hover { color: #fff; text-decoration: underline; }
   .dock .btn.line { color: var(--blue); box-shadow: inset 0 0 0 1.5px var(--blue); }
 }
 @media (max-width: 380px) {
-  .pic { margin-top: -12px; }
   .clients ul { column-gap: 16px; }
   .clients b { font-size: 21px; }
   .pins text { font-size: 47px; }
